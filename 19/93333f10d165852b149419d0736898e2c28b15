@@ -1,0 +1,14 @@
+plans/cdxgen-pqc-transition.md
+  h_0926447d100ad2 48,52,56,60,64,68,72,76,80,84,88,92,96,100,104,108,112,116-117,119-122
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1993333f10d165852b149419d0736898e2c28b15",
+  "prompts": {},
+  "humans": {
+    "h_0926447d100ad2": {
+      "author": "Prabhu Subramanian <prabhu@appthreat.com>"
+    }
+  }
+}
