@@ -1,0 +1,21 @@
+plans/plugins-memory-safety-corpus.sh
+  s_ac19dcb21377e7::t_fc5fd9b08b32b8 1-51
+plans/plugins-memory-safety.corpus.json
+  s_ac19dcb21377e7::t_4bdf2139336e62 1-372
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "fa7bc6bdd33c926dbe47669852c1abf44015a2d5",
+  "prompts": {},
+  "sessions": {
+    "s_ac19dcb21377e7": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "sess_ebca1e6f-7b7d-4c78-a059-aef386c22eaf",
+        "model": "GLM-5.3"
+      },
+      "human_author": "Prabhu Subramanian <prabhu@appthreat.com>"
+    }
+  }
+}
