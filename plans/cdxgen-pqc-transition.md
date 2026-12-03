@@ -45,79 +45,81 @@ Out of scope: changing anyone's code or configuration (the tools report and sugg
 
 ## Deliverables
 
-Milestones: cdxgen 13.10.0 for bugs and small data changes, 14.0.0 for the rest; cdxgen-plugins-bin 4.5.0; atom and chen v5.0.0.
+Milestones: every cdxgen deliverable is in cdxgen 13.10.0; the helpers in cdxgen-plugins-bin 4.5.0; atom and chen v5.0.0.
 
 ### D1. Post-quantum facts at CycloneDX 1.6 and 1.7
 
-[#4950](https://github.com/cdxgen/cdxgen/issues/4950). The IR 8547 class, `deprecatedAfter`, `disallowedAfter` and source become component properties at 1.6 and 1.7, not only CycloneDX 2.0 risks. Milestone 13.10.0.
+[#4950](https://github.com/cdxgen/cdxgen/issues/4950). The IR 8547 class, `deprecatedAfter`, `disallowedAfter` and source become component properties at 1.6 and 1.7, not only CycloneDX 2.0 risks.
 
 ### D2. CNSA 2.0 and 1.0 status
 
-[#4951](https://github.com/cdxgen/cdxgen/issues/4951), with [#4949](https://github.com/cdxgen/cdxgen/issues/4949) (LMS, HSS, XMSS) and [#4948](https://github.com/cdxgen/cdxgen/issues/4948) (registry families). A cited data file and a `cdx:crypto:cnsa:status` property on every classified algorithm, curve and group. Milestone 14.0.0.
+[#4951](https://github.com/cdxgen/cdxgen/issues/4951), with [#4949](https://github.com/cdxgen/cdxgen/issues/4949) (LMS, HSS, XMSS) and [#4948](https://github.com/cdxgen/cdxgen/issues/4948) (registry families). A cited data file and a `cdx:crypto:cnsa:status` property on every classified algorithm, curve and group.
 
 ### D3. Migration targets
 
-[#4958](https://github.com/cdxgen/cdxgen/issues/4958). The replacement algorithm by function, the API in the component's language and the first runtime version that has it, and for TLS stacks the first version (or setting) that uses the hybrid group by default. Milestone 13.10.0.
+[#4958](https://github.com/cdxgen/cdxgen/issues/4958). The replacement algorithm by function, the API in the component's language and the first runtime version that has it, and for TLS stacks the first version (or setting) that uses the hybrid group by default.
 
 ### D4. More TLS stacks and the system OpenSSL
 
-[#4959](https://github.com/cdxgen/cdxgen/issues/4959). Extend `tls-key-exchange-defaults.json` with the stacks that now default to hybrid key exchange (Bouncy Castle JSSE, NSS, LibreSSL, Conscrypt, Envoy, Caddy, Apple URLSession and Network.framework) and the ones that do not (Windows Schannel, HAProxy without AWS-LC, wolfSSL builds), and resolve runtimes that use the operating system's library (Python, .NET on Linux, Ruby, PHP, nginx, Apache) to the OpenSSL package found in the image or root file system. Milestone 13.10.0.
+[#4959](https://github.com/cdxgen/cdxgen/issues/4959). Extend `tls-key-exchange-defaults.json` with the stacks that now default to hybrid key exchange (Bouncy Castle JSSE, NSS, LibreSSL, Conscrypt, Envoy, Caddy, Apple URLSession and Network.framework) and the ones that do not (Windows Schannel, HAProxy without AWS-LC, wolfSSL builds), and resolve runtimes that use the operating system's library (Python, .NET on Linux, Ruby, PHP, nginx, Apache) to the OpenSSL package found in the image or root file system.
 
 ### D5. `cbom-pqc` rules and policy profiles in cdx-audit
 
-[#4960](https://github.com/cdxgen/cdxgen/issues/4960), with the public-key family fix [#4961](https://github.com/cdxgen/cdxgen/issues/4961). A migration rule pack that reads the facts from D1 to D4 and D6 to D10: quantum-vulnerable key establishment on a TLS endpoint, a TLS stack whose default is classical while an upgrade exists, a configured group list that removes the hybrid group, a classical fallback left after a hybrid group is configured, pre-standard Kyber hybrids, long-lived roots and code-signing keys, certificates valid past the deprecation dates, policy profiles for IR 8547 and CNSA 2.0. Includes the CBS-001 fix [#4952](https://github.com/cdxgen/cdxgen/issues/4952). Milestone 14.0.0.
+[#4960](https://github.com/cdxgen/cdxgen/issues/4960), with the public-key family fix [#4961](https://github.com/cdxgen/cdxgen/issues/4961). A migration rule pack that reads the facts from D1 to D4 and D6 to D10: quantum-vulnerable key establishment on a TLS endpoint, a TLS stack whose default is classical while an upgrade exists, a configured group list that removes the hybrid group, a classical fallback left after a hybrid group is configured, pre-standard Kyber hybrids, long-lived roots and code-signing keys, certificates valid past the deprecation dates, policy profiles for IR 8547 and CNSA 2.0. Includes the CBS-001 fix [#4952](https://github.com/cdxgen/cdxgen/issues/4952).
 
 ### D6. TLS, SSH and VPN settings in configuration and code
 
-[#4953](https://github.com/cdxgen/cdxgen/issues/4953) for configuration files, [#4962](https://github.com/cdxgen/cdxgen/issues/4962) for TLS settings written in code (Node.js `tls` options, Java `SSLParameters`, Python `ssl.SSLContext`, C `SSL_CTX_*`), with [cdxgen-plugins-bin#260](https://github.com/cdxgen/cdxgen-plugins-bin/issues/260) (Go) and [#261](https://github.com/cdxgen/cdxgen-plugins-bin/issues/261) (Rust). The chen tags it needs: [AppThreat/chen#362](https://github.com/AppThreat/chen/issues/362). Milestones 14.0.0, plugins 4.5.0, chen v5.0.0.
+[#4953](https://github.com/cdxgen/cdxgen/issues/4953) for configuration files, [#4962](https://github.com/cdxgen/cdxgen/issues/4962) for TLS settings written in code (Node.js `tls` options, Java `SSLParameters`, Python `ssl.SSLContext`, C `SSL_CTX_*`), with [cdxgen-plugins-bin#260](https://github.com/cdxgen/cdxgen-plugins-bin/issues/260) (Go) and [#261](https://github.com/cdxgen/cdxgen-plugins-bin/issues/261) (Rust). The chen tags it needs: [AppThreat/chen#362](https://github.com/AppThreat/chen/issues/362).
 
 ### D7. Every producer keeps what it finds
 
-The language gaps found with reproducers: [#4921](https://github.com/cdxgen/cdxgen/issues/4921) (atom flows by text), [#4954](https://github.com/cdxgen/cdxgen/issues/4954) (Swift), [#4955](https://github.com/cdxgen/cdxgen/issues/4955) (kosi mapping, a validation failure), [#4956](https://github.com/cdxgen/cdxgen/issues/4956) (dosai findings), [#4957](https://github.com/cdxgen/cdxgen/issues/4957) (golem parameter sets), [cdxgen-plugins-bin#259](https://github.com/cdxgen/cdxgen-plugins-bin/issues/259) (kosi key generation and KEM), [AppThreat/atom#431](https://github.com/AppThreat/atom/issues/431) and [#438](https://github.com/AppThreat/atom/issues/438), [AppThreat/chen#361](https://github.com/AppThreat/chen/issues/361), and JWT and JOSE signing algorithms (recorded for JavaScript; the library-internal noise from `node_modules` is [#4963](https://github.com/cdxgen/cdxgen/issues/4963)). Milestones 13.10.0 for the bugs, 14.0.0 and v5.0.0 for the rest.
+The language gaps found with reproducers: [#4921](https://github.com/cdxgen/cdxgen/issues/4921) (atom flows by text), [#4954](https://github.com/cdxgen/cdxgen/issues/4954) (Swift), [#4955](https://github.com/cdxgen/cdxgen/issues/4955) (kosi mapping, a validation failure), [#4956](https://github.com/cdxgen/cdxgen/issues/4956) (dosai findings), [#4957](https://github.com/cdxgen/cdxgen/issues/4957) (golem parameter sets), [cdxgen-plugins-bin#259](https://github.com/cdxgen/cdxgen-plugins-bin/issues/259) (kosi key generation and KEM), [AppThreat/atom#431](https://github.com/AppThreat/atom/issues/431) and [#438](https://github.com/AppThreat/atom/issues/438), [AppThreat/chen#361](https://github.com/AppThreat/chen/issues/361), and JWT and JOSE signing algorithms (recorded for JavaScript; the library-internal noise from `node_modules` is [#4963](https://github.com/cdxgen/cdxgen/issues/4963)).
 
 ### D8. Signing keys and trust anchors in the software supply chain
 
-[#4964](https://github.com/cdxgen/cdxgen/issues/4964) (keys and keystores that are missed today) and [#4965](https://github.com/cdxgen/cdxgen/issues/4965) (Sigstore, provenance and what each key signs). SSH host and user keys, package repository signing keys (apt, rpm, apk), Sigstore and cosign keys and bundles, Java keystores, and the link from each to what it signs, so the advisory's fourth action (re-sign) has a list. Binaries and firmware come from blint and romi. Milestone 14.0.0.
+[#4964](https://github.com/cdxgen/cdxgen/issues/4964) (keys and keystores that are missed today) and [#4965](https://github.com/cdxgen/cdxgen/issues/4965) (Sigstore, provenance and what each key signs). SSH host and user keys, package repository signing keys (apt, rpm, apk), Sigstore and cosign keys and bundles, Java keystores, and the link from each to what it signs, so the advisory's fourth action (re-sign) has a list. Binaries and firmware come from blint and romi.
 
 ### D9. Infrastructure code and cloud TLS policies
 
-[#4966](https://github.com/cdxgen/cdxgen/issues/4966). Terraform and OpenTofu (`tls_private_key`, KMS key specs, certificate key algorithms, load balancer and CDN TLS policies), Kubernetes ingress and service mesh TLS settings, Helm values, and WireGuard and OpenVPN configuration. Cloud policies get the same kind of cited defaults table as TLS stacks (for example the AWS `*-PQ-2025-09` policies). Milestone 14.0.0.
+[#4966](https://github.com/cdxgen/cdxgen/issues/4966). Terraform and OpenTofu (`tls_private_key`, KMS key specs, certificate key algorithms, load balancer and CDN TLS policies), Kubernetes ingress and service mesh TLS settings, Helm values, and WireGuard and OpenVPN configuration. Cloud policies get the same kind of cited defaults table as TLS stacks (for example the AWS `*-PQ-2025-09` policies).
 
 ### D10. Observed key exchange: tracebom and an opt-in TLS and SSH probe
 
-[cdxgen-plugins-bin#262](https://github.com/cdxgen/cdxgen-plugins-bin/issues/262). tracebom already records offered and negotiated groups. Add an opt-in probe (a trustinspector subcommand in cdxgen-plugins-bin) that connects to endpoints the user names, or that a SaaSBOM lists when the user agrees, offers the hybrid groups and records what the server selects and the certificate chain's algorithms, as the OMB inventory's "network scanning" leg. Never on by default, never a range scan. Milestone plugins 4.5.0 and cdxgen 14.0.0.
+[cdxgen-plugins-bin#262](https://github.com/cdxgen/cdxgen-plugins-bin/issues/262). tracebom already records offered and negotiated groups. Add an opt-in probe (a trustinspector subcommand in cdxgen-plugins-bin) that connects to endpoints the user names, or that a SaaSBOM lists when the user agrees, offers the hybrid groups and records what the server selects and the certificate chain's algorithms, as the OMB inventory's "network scanning" leg. Never on by default, never a range scan. 
 
 ### D11. Evinse: where each use is and what reaches it
 
-[#4967](https://github.com/cdxgen/cdxgen/issues/4967). Occurrences with file and line and, where an engine gives one, a callstack for every producer's crypto components; the join from a crypto use to the SaaSBOM endpoint that exposes it and to data-flow sources tagged as sensitive; and per-language parity with the JavaScript path. Milestone 14.0.0.
+[#4967](https://github.com/cdxgen/cdxgen/issues/4967). Occurrences with file and line and, where an engine gives one, a callstack for every producer's crypto components; the join from a crypto use to the SaaSBOM endpoint that exposes it and to data-flow sources tagged as sensitive; and per-language parity with the JavaScript path.
 
 ### D12. Crypto agility and migration effort
 
-[#4968](https://github.com/cdxgen/cdxgen/issues/4968). Facts that tell a team how hard a change is: whether the algorithm is a literal, a constant, configuration or a parameter; how many call sites reach each algorithm and through which project wrapper; and whether the provider is pluggable (JCA provider, OpenSSL provider, rustls `CryptoProvider`). Milestone 14.0.0.
+[#4968](https://github.com/cdxgen/cdxgen/issues/4968). Facts that tell a team how hard a change is: whether the algorithm is a literal, a constant, configuration or a parameter; how many call sites reach each algorithm and through which project wrapper; and whether the provider is pluggable (JCA provider, OpenSSL provider, rustls `CryptoProvider`).
 
 ### D13. The migration view: `cdxi`, reports and diffs
 
-[#4969](https://github.com/cdxgen/cdxgen/issues/4969). A `.pqc` view in `cdxi` and a `cdx-audit` Markdown and HTML report grouped by the advisory's six actions, with counts, not-assessed areas and the step for each item; and a CBOM comparison that tells a team what moved between two scans. Milestone 14.0.0.
+[#4969](https://github.com/cdxgen/cdxgen/issues/4969). A `.pqc` view in `cdxi` and a `cdx-audit` Markdown and HTML report grouped by the advisory's six actions, with counts, not-assessed areas and the step for each item; and a CBOM comparison that tells a team what moved between two scans.
 
 ### D14. CBOM completeness and minimum elements
 
-[#4970](https://github.com/cdxgen/cdxgen/issues/4970). A `cdx-validate` benchmark for what a migration needs from each crypto component (OID, primitive, parameter set, function, location, provider, class), and the CISA CBOM minimum elements when they are published (due around March 2027). Milestone 14.0.0.
+[#4970](https://github.com/cdxgen/cdxgen/issues/4970). A `cdx-validate` benchmark for what a migration needs from each crypto component (OID, primitive, parameter set, function, location, provider, class), and the CISA CBOM minimum elements when they are published (due around March 2027).
 
 ### D15. PQC corpus and scorer
 
-[#4971](https://github.com/cdxgen/cdxgen/issues/4971). Labelled fixtures per language, configuration set, certificate set and container image, shared with dep-scan's crypto corpus, with precision and recall per producer and per rule in CI. Milestone 14.0.0.
+[#4971](https://github.com/cdxgen/cdxgen/issues/4971). Labelled fixtures per language, configuration set, certificate set and container image, shared with dep-scan's crypto corpus, with precision and recall per producer and per rule in CI.
 
 ### D16. Documentation and agent skills
 
-[#4972](https://github.com/cdxgen/cdxgen/issues/4972). A "Post-quantum migration with cdxgen" guide that follows the six actions with commands and sample output, updated `docs/CUSTOM_PROPERTIES.md`, and a migration skill in the cdxgen agent plugins with evals. Milestone 14.0.0.
+[#4972](https://github.com/cdxgen/cdxgen/issues/4972). A "Post-quantum migration with cdxgen" guide that follows the six actions with commands and sample output, updated `docs/CUSTOM_PROPERTIES.md`, and a migration skill in the cdxgen agent plugins with evals.
 
 ## Order of work
 
+All waves land in cdxgen 13.10.0; the waves give the order inside the release.
+
 ```
-13.10.0  D1, D3, D4, and the bugs #4952, #4955, #4956, #4957, #4961, #4963, #4964
-wave 1   D2, D5, D6, D15 (corpus first, so every later change is measured)
-wave 2   D7 rest, D8, D9, D11, D12
-wave 3   D10, D13, D14, D16
+wave 1   D15 (corpus first, so every later change is measured), D1, D3, D4, and the bugs #4952, #4955, #4956, #4957, #4961, #4963, #4964
+wave 2   D2, D5, D6, D7 rest
+wave 3   D8, D9, D11, D12
+wave 4   D10, D13, D14, D16
 ```
 
 ## Risks and open questions
