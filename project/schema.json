@@ -4,7 +4,8 @@
   "public": true,
   "shortDescription": "Roadmap and work tracking for the cdxgen organization. See https://github.com/cdxgen/.github/tree/main/project",
   "repositories": [
-    "cdxgen/cdxgen"
+    "cdxgen/cdxgen",
+    "cdxgen/cdxgen-plugins-bin"
   ],
   "fields": [
     {
@@ -180,6 +181,9 @@
         "lang:swift": "Swift",
         "lang:c": "C and C++",
         "lang:container": "Containers",
+        "rusi": "Rust",
+        "golem": "Go",
+        "kosi": "Java",
         "evinse": "Evinse",
         "cbom": "CBOM",
         "aibom": "AI-BOM",
@@ -187,6 +191,7 @@
         "build": "Build and CI",
         "infra": "Build and CI",
         "documentation": "Documentation",
+        "memory-safety": "Security",
         "security": "Security"
       }
     }
