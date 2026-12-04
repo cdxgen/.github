@@ -34,12 +34,12 @@ if (q.includes("projectsV2")) {
   data = { organization: { projectsV2: { nodes: [${JSON.stringify(project)}] } } };
 } else if (q.includes("pullRequests(first")) {
   data = { repository: { pullRequests: { pageInfo: { hasNextPage: false, endCursor: null },
-    nodes: [{ id: "pr1", number: 7, isDraft: false, merged: true, milestone: { title: "v4" }, labels: { nodes: [{ name: "lang:go" }] } },
-            { id: "pr2", number: 8, isDraft: false, merged: false, milestone: null, labels: { nodes: [] } }] } } };
+    nodes: request.variables.name === "cdxgen" ? [{ id: "pr1", number: 7, isDraft: false, merged: true, milestone: { title: "v4" }, labels: { nodes: [{ name: "lang:go" }] } },
+            { id: "pr2", number: 8, isDraft: false, merged: false, milestone: null, labels: { nodes: [] } }] : [] } } };
 } else if (q.includes("issues(first")) {
   data = { repository: { issues: { pageInfo: { hasNextPage: false, endCursor: null },
-    nodes: [{ id: "i1", number: 1, labels: { nodes: [{ name: "lang:go" }] } },
-            { id: "i2", number: 2, labels: { nodes: [] } }] } } };
+    nodes: request.variables.name === "cdxgen" ? [{ id: "i1", number: 1, labels: { nodes: [{ name: "lang:go" }] } },
+            { id: "i2", number: 2, labels: { nodes: [] } }] : [] } } };
 } else if (q.includes("addProjectV2ItemById") && request.variables.content === "i2") {
   console.error("Content already exists in this project");
   process.exit(1);
@@ -98,10 +98,10 @@ if (q.includes("projectsV2")) {
   data = { organization: { projectsV2: { nodes: [${JSON.stringify(project)}] } } };
 } else if (q.includes("pullRequests(first")) {
   data = { repository: { pullRequests: { pageInfo: { hasNextPage: false, endCursor: null },
-    nodes: [{ id: "pr1", number: 7, isDraft: false, merged: true, milestone: { title: "v4" }, labels: { nodes: [{ name: "lang:go" }] } },
-            { id: "pr2", number: 8, isDraft: false, merged: false, milestone: null, labels: { nodes: [] } }] } } };
+    nodes: request.variables.name === "cdxgen" ? [{ id: "pr1", number: 7, isDraft: false, merged: true, milestone: { title: "v4" }, labels: { nodes: [{ name: "lang:go" }] } },
+            { id: "pr2", number: 8, isDraft: false, merged: false, milestone: null, labels: { nodes: [] } }] : [] } } };
 } else if (q.includes("issues(first")) {
-  data = { repository: { issues: { pageInfo: { hasNextPage: false, endCursor: null }, nodes: q.includes("CLOSED") ? [{ id: "ci1", number: 5, milestone: { title: "v4" }, labels: { nodes: [] } }, { id: "ci2", number: 6, milestone: null, labels: { nodes: [] } }] : [] } } };
+  data = { repository: { issues: { pageInfo: { hasNextPage: false, endCursor: null }, nodes: request.variables.name === "cdxgen" && q.includes("CLOSED") ? [{ id: "ci1", number: 5, milestone: { title: "v4" }, labels: { nodes: [] } }, { id: "ci2", number: 6, milestone: null, labels: { nodes: [] } }] : [] } } };
 } else if (q.includes("addProjectV2ItemById")) {
   appendFileSync(${JSON.stringify(log)}, "add " + request.variables.content + "\\n");
   data = { addProjectV2ItemById: { item: { id: "item-" + request.variables.content } } };
