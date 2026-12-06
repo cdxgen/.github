@@ -1,0 +1,23 @@
+project/test/backfill.test.mjs
+  s_a8c523594712b9::t_ceaa34520fec85 37-38,41-42
+  s_a8c523594712b9::t_f83970ff965d64 101-102,104
+project/schema.json
+  s_a8c523594712b9::t_0ba334d56ce0e9 184-186,194
+  s_a8c523594712b9::t_8126bd6d9f091b 7-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "15dd733d199e75ee60eff7c8eb7ed092ec54ca72",
+  "prompts": {},
+  "sessions": {
+    "s_a8c523594712b9": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "sess_d34d3dbd-39ce-4029-9f79-5cf9a757f54c",
+        "model": "GLM-5.3"
+      },
+      "human_author": "Team AppThreat <cloud@appthreat.com>"
+    }
+  }
+}
