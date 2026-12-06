@@ -157,6 +157,8 @@ wave 3   D10, D13, D14, D16
 wave 4   D17 to D25 (added 2026-12-06; the golem OID fix in D25 goes with the 13.10.0 bugs)
 ```
 
+dep-scan 7.0.0 takes post-quantum readiness and crypto reachability, not the harvest-now-decrypt-later channel view (the maintainer's choice on 2026-12-06). D20 to D24 feed readiness and keep their milestone. D17, D18 and D19 feed only the channel view and are Horizon Later with no milestone. In D25, the golem OID fix ([cdxgen-plugins-bin#276](https://github.com/cdxgen/cdxgen-plugins-bin/issues/276)) and the enclosing function ([cdxgen-plugins-bin#277](https://github.com/cdxgen/cdxgen-plugins-bin/issues/277)) stay; the constant-time, client-transport and JWE items ([#278](https://github.com/cdxgen/cdxgen-plugins-bin/issues/278), [#279](https://github.com/cdxgen/cdxgen-plugins-bin/issues/279), [#280](https://github.com/cdxgen/cdxgen-plugins-bin/issues/280)) come later.
+
 ## Risks and open questions
 
 - **Facts go stale.** Runtime defaults change every few months. Each data file carries `lastUpdated`, each row a source, and a scheduled check compares the rows with the latest release notes of each project; a stale table is a bug, not a feature request.
