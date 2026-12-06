@@ -111,6 +111,42 @@ The language gaps found with reproducers: [#4921](https://github.com/cdxgen/cdxg
 
 [#4972](https://github.com/cdxgen/cdxgen/issues/4972). A "Post-quantum migration with cdxgen" guide that follows the six actions with commands and sample output, updated `docs/CUSTOM_PROPERTIES.md`, and a migration skill in the cdxgen agent plugins with evals. Milestone 14.0.0.
 
+### D17. Channels: services linked to the TLS stack that protects them
+
+[cdxgen#5003](https://github.com/cdxgen/cdxgen/issues/5003). A `cdx:service:transport` fact (`tls`, `mtls`, `cleartext`, `unknown`) on every inbound and outbound service, a reference to the TLS stack component that serves it, and the configuration that overrides the stack's default, so harvest-now-decrypt-later risk can be read per channel rather than per algorithm call. Added on 2026-12-06 for dep-scan's harvest-now-decrypt-later view ([depscan-v7-crypto.md](https://github.com/owasp-dep-scan/.github/blob/main/plans/depscan-v7-crypto.md) D13). Milestone 14.0.0.
+
+### D18. Data classification on services
+
+[cdxgen#5004](https://github.com/cdxgen/cdxgen/issues/5004), with [atom#445](https://github.com/AppThreat/atom/issues/445) running chen's PII tags on every front end. `services[].data[]` filled from atom's sensitive-data tags and the plugins' sources, so a channel can say what it carries. Milestone 14.0.0.
+
+### D19. Transport settings of database, broker and RPC clients
+
+[cdxgen#5005](https://github.com/cdxgen/cdxgen/issues/5005) for configuration files and connection strings, and [cdxgen-plugins-bin#279](https://github.com/cdxgen/cdxgen-plugins-bin/issues/279) for code in golem, kosi, dosai and rusi: Postgres `sslmode`, MySQL `ssl-mode`, MongoDB `tls`, Kafka `security.protocol`, `rediss://`, `amqps://`, and the gRPC insecure channel APIs. Milestone 14.0.0.
+
+### D20. Forward secrecy and session ticket keys
+
+[cdxgen#5006](https://github.com/cdxgen/cdxgen/issues/5006). `cdx:crypto:tls:forwardSecrecy` from the configured suites, a `cbom-security` rule for static RSA key exchange, and ticket key files recorded as related crypto material by location only. Milestone 14.0.0.
+
+### D21. SSH key-exchange defaults
+
+[cdxgen#5007](https://github.com/cdxgen/cdxgen/issues/5007). A cited table beside the TLS defaults for OpenSSH, Go `x/crypto/ssh`, paramiko, JSch, Apache MINA SSHD, libssh, Dropbear and russh, by version. Milestone 14.0.0.
+
+### D22. The first library version that offers ML-KEM and ML-DSA
+
+[cdxgen#5008](https://github.com/cdxgen/cdxgen/issues/5008). Per ecosystem, the package and first version with a post-quantum API (Go standard library, `x/crypto`, pyca/cryptography, `aws-lc-rs`, RustCrypto, Bouncy Castle, liboqs and its wrappers), and a `cdx:crypto:pqc:libraryReadyFrom` property on the components that use them. Extends D3. Milestone 14.0.0.
+
+### D23. One effective key exchange
+
+[cdxgen#5009](https://github.com/cdxgen/cdxgen/issues/5009). `cdx:crypto:tls:effectiveKeyExchange` and its source, resolved once from observed, configured and default facts, with a conflict between them reported. Milestone 14.0.0.
+
+### D24. TLS stacks inside binaries
+
+[cdxgen#5010](https://github.com/cdxgen/cdxgen/issues/5010). The TLS defaults table applied to OpenSSL, BoringSSL, AWS-LC, wolfSSL and Go toolchain components that blint identifies inside binaries ([blint#350](https://github.com/owasp-dep-scan/blint/issues/350)). Milestone 14.0.0.
+
+### D25. Producer fixes and additions for golem, rusi and kosi
+
+[cdxgen-plugins-bin#276](https://github.com/cdxgen/cdxgen-plugins-bin/issues/276) (SHA-1 carries an OID from Novell's arc, and the HMAC, ECDSA and ML-DSA entries guess), [cdxgen-plugins-bin#277](https://github.com/cdxgen/cdxgen-plugins-bin/issues/277) (enclosing function on crypto items), [cdxgen-plugins-bin#278](https://github.com/cdxgen/cdxgen-plugins-bin/issues/278) (non-constant-time comparisons of MACs, hashes and signatures) and [cdxgen-plugins-bin#280](https://github.com/cdxgen/cdxgen-plugins-bin/issues/280) (JWE, KMS key wrapping, OpenPGP and age). Milestone cdxgen-plugins-bin 4.5.0 for the OID fix, 4.6.0 or later for the rest.
+
 ## Order of work
 
 ```
@@ -118,6 +154,7 @@ The language gaps found with reproducers: [#4921](https://github.com/cdxgen/cdxg
 wave 1   D2, D5, D6, D15 (corpus first, so every later change is measured)
 wave 2   D7 rest, D8, D9, D11, D12
 wave 3   D10, D13, D14, D16
+wave 4   D17 to D25 (added 2026-12-06; the golem OID fix in D25 goes with the 13.10.0 bugs)
 ```
 
 ## Risks and open questions
