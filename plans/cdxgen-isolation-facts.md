@@ -97,6 +97,8 @@ Milestones: cdxgen 14.0.0 unless stated; cdx-hbom and safer-exec have no milesto
 
 ## Order of work
 
+dep-scan's isolation and hardware-isolation analyzers, the readers of these facts, come after dep-scan 7.0.0 (the maintainer's choice on 2026-12-06), so this epic and its issues, and the cdx-hbom and safer-exec issues, are Horizon Later with no milestone.
+
 D1, D5, D12, D13 and D14 first, because every rule needs their facts. D2, D3, D7, D11 and D15 can run in parallel with them. D4, D6, D9 and D10 follow their facts; each rule lands with a positive, a negative and an "unknown" fixture. D8 and D16 last.
 
 ## Risks and open questions
