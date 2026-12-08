@@ -49,27 +49,27 @@ Milestones: cdxgen 13.10.0 for bugs and small data changes, 14.0.0 for the rest;
 
 ### D1. Post-quantum facts at CycloneDX 1.6 and 1.7
 
-[#4950](https://github.com/cdxgen/cdxgen/issues/4950). The IR 8547 class, `deprecatedAfter`, `disallowedAfter` and source become component properties at 1.6 and 1.7, not only CycloneDX 2.0 risks. Milestone 13.10.0.
+[#4950](https://github.com/cdxgen/cdxgen/issues/4950) (merged in [cdxgen#5019](https://github.com/cdxgen/cdxgen/pull/5019) for 13.10.0). The IR 8547 class, `deprecatedAfter`, `disallowedAfter` and source become component properties at 1.6 and 1.7, not only CycloneDX 2.0 risks. Milestone 13.10.0.
 
 ### D2. CNSA 2.0 and 1.0 status
 
-[#4951](https://github.com/cdxgen/cdxgen/issues/4951), with [#4949](https://github.com/cdxgen/cdxgen/issues/4949) (LMS, HSS, XMSS) and [#4948](https://github.com/cdxgen/cdxgen/issues/4948) (registry families). A cited data file and a `cdx:crypto:cnsa:status` property on every classified algorithm, curve and group. Milestone 14.0.0.
+[#4951](https://github.com/cdxgen/cdxgen/issues/4951) (merged in [cdxgen#5019](https://github.com/cdxgen/cdxgen/pull/5019) for 13.10.0), with [#4949](https://github.com/cdxgen/cdxgen/issues/4949) (LMS, HSS, XMSS) and [#4948](https://github.com/cdxgen/cdxgen/issues/4948) (registry families) still open. A cited data file and a `cdx:crypto:cnsa:status` property on every classified algorithm, curve and group. Milestone 13.10.0 for #4951, #4948 and #4949.
 
 ### D3. Migration targets
 
-[#4958](https://github.com/cdxgen/cdxgen/issues/4958). The replacement algorithm by function, the API in the component's language and the first runtime version that has it, and for TLS stacks the first version (or setting) that uses the hybrid group by default. Milestone 13.10.0.
+[#4958](https://github.com/cdxgen/cdxgen/issues/4958) (merged in [cdxgen#5019](https://github.com/cdxgen/cdxgen/pull/5019) for 13.10.0). The replacement algorithm by function, the API in the component's language and the first runtime version that has it, and for TLS stacks the first version (or setting) that uses the hybrid group by default. Milestone 13.10.0.
 
 ### D4. More TLS stacks and the system OpenSSL
 
-[#4959](https://github.com/cdxgen/cdxgen/issues/4959). Extend `tls-key-exchange-defaults.json` with the stacks that now default to hybrid key exchange (Bouncy Castle JSSE, NSS, LibreSSL, Conscrypt, Envoy, Caddy, Apple URLSession and Network.framework) and the ones that do not (Windows Schannel, HAProxy without AWS-LC, wolfSSL builds), and resolve runtimes that use the operating system's library (Python, .NET on Linux, Ruby, PHP, nginx, Apache) to the OpenSSL package found in the image or root file system. Milestone 13.10.0.
+[#4959](https://github.com/cdxgen/cdxgen/issues/4959) (merged in [cdxgen#5019](https://github.com/cdxgen/cdxgen/pull/5019) for 13.10.0). Extend `tls-key-exchange-defaults.json` with the stacks that now default to hybrid key exchange (Bouncy Castle JSSE, NSS, LibreSSL, Envoy, Caddy, HAProxy, Apple OS 26, Go 1.27.5; Conscrypt, Windows Schannel and wolfSSL have no rows yet) and resolve runtimes that use the operating system's library (Python, including unpackaged interpreters in `/usr/local/bin`, .NET on Linux, Ruby, PHP, nginx, Apache) to the OpenSSL or LibreSSL package found in the image or root file system. Milestone 13.10.0.
 
 ### D5. `cbom-pqc` rules and policy profiles in cdx-audit
 
-[#4960](https://github.com/cdxgen/cdxgen/issues/4960), with the public-key family fix [#4961](https://github.com/cdxgen/cdxgen/issues/4961). A migration rule pack that reads the facts from D1 to D4 and D6 to D10: quantum-vulnerable key establishment on a TLS endpoint, a TLS stack whose default is classical while an upgrade exists, a configured group list that removes the hybrid group, a classical fallback left after a hybrid group is configured, pre-standard Kyber hybrids, long-lived roots and code-signing keys, certificates valid past the deprecation dates, policy profiles for IR 8547 and CNSA 2.0. Includes the CBS-001 fix [#4952](https://github.com/cdxgen/cdxgen/issues/4952). Milestone 14.0.0.
+[#4960](https://github.com/cdxgen/cdxgen/issues/4960), with the public-key family fix [#4961](https://github.com/cdxgen/cdxgen/issues/4961) and the CBS-001 fix [#4952](https://github.com/cdxgen/cdxgen/issues/4952) (all three merged in [cdxgen#5019](https://github.com/cdxgen/cdxgen/pull/5019) for 13.10.0). A migration rule pack (PQC-001 to PQC-010, opt-in through `--bom-audit-categories cbom-pqc` or `cdx-audit --categories cbom-pqc`) that reads the facts from D1 to D4 and D6 to D10 with rendered rule mitigations and policy profiles for IR 8547 and CNSA 2.0 (`--policy cnsa-2.0`). Milestone 13.10.0.
 
 ### D6. TLS, SSH and VPN settings in configuration and code
 
-[#4953](https://github.com/cdxgen/cdxgen/issues/4953) for configuration files, [#4962](https://github.com/cdxgen/cdxgen/issues/4962) for TLS settings written in code (Node.js `tls` options, Java `SSLParameters`, Python `ssl.SSLContext`, C `SSL_CTX_*`), with [cdxgen-plugins-bin#260](https://github.com/cdxgen/cdxgen-plugins-bin/issues/260) (Go) and [#261](https://github.com/cdxgen/cdxgen-plugins-bin/issues/261) (Rust). The chen tags it needs: [AppThreat/chen#362](https://github.com/AppThreat/chen/issues/362). Milestones 14.0.0, plugins 4.5.0, chen v5.0.0.
+[#4953](https://github.com/cdxgen/cdxgen/issues/4953) for configuration files, [#4962](https://github.com/cdxgen/cdxgen/issues/4962) for TLS settings written in code (Node.js `tls` options, Java `SSLParameters`, Python `ssl.SSLContext`, C `SSL_CTX_*`), with [cdxgen-plugins-bin#260](https://github.com/cdxgen/cdxgen-plugins-bin/issues/260) (Go, merged in [cdxgen-plugins-bin#282](https://github.com/cdxgen/cdxgen-plugins-bin/pull/282) for 4.5.0; cdxgen mapping of the per-site TLS and GODEBUG properties tracked with #4955 to #4957) and [#261](https://github.com/cdxgen/cdxgen-plugins-bin/issues/261) (Rust). The chen tags it needs: [AppThreat/chen#362](https://github.com/AppThreat/chen/issues/362). Milestones 14.0.0, plugins 4.5.0, chen v5.0.0.
 
 ### D7. Every producer keeps what it finds
 
@@ -93,7 +93,7 @@ The language gaps found with reproducers: [#4921](https://github.com/cdxgen/cdxg
 
 ### D12. Crypto agility and migration effort
 
-[#4968](https://github.com/cdxgen/cdxgen/issues/4968). Facts that tell a team how hard a change is: whether the algorithm is a literal, a constant, configuration or a parameter; how many call sites reach each algorithm and through which project wrapper; and whether the provider is pluggable (JCA provider, OpenSSL provider, rustls `CryptoProvider`). Milestone 14.0.0.
+[#4968](https://github.com/cdxgen/cdxgen/issues/4968) (JavaScript agility merged in [cdxgen#5019](https://github.com/cdxgen/cdxgen/pull/5019) for 13.10.0; the `parameter` kind and the other producers remain open). Facts that tell a team how hard a change is: whether the algorithm is a literal, a constant, configuration or a parameter; how many call sites reach each algorithm and through which project wrapper; and whether the provider is pluggable (JCA provider, OpenSSL provider, rustls `CryptoProvider`). Milestone 14.0.0.
 
 ### D13. The migration view: `cdxi`, reports and diffs
 
@@ -145,7 +145,7 @@ The language gaps found with reproducers: [#4921](https://github.com/cdxgen/cdxg
 
 ### D25. Producer fixes and additions for golem, rusi and kosi
 
-[cdxgen-plugins-bin#276](https://github.com/cdxgen/cdxgen-plugins-bin/issues/276) (SHA-1 carries an OID from Novell's arc, and the HMAC, ECDSA and ML-DSA entries guess), [cdxgen-plugins-bin#277](https://github.com/cdxgen/cdxgen-plugins-bin/issues/277) (enclosing function on crypto items), [cdxgen-plugins-bin#278](https://github.com/cdxgen/cdxgen-plugins-bin/issues/278) (non-constant-time comparisons of MACs, hashes and signatures) and [cdxgen-plugins-bin#280](https://github.com/cdxgen/cdxgen-plugins-bin/issues/280) (JWE, KMS key wrapping, OpenPGP and age). Milestone cdxgen-plugins-bin 4.5.0 for the OID fix, 4.6.0 or later for the rest.
+[cdxgen-plugins-bin#276](https://github.com/cdxgen/cdxgen-plugins-bin/issues/276) (SHA-1 OID and HMAC, ECDSA and ML-DSA OIDs; closed in golem by [cdxgen-plugins-bin#282](https://github.com/cdxgen/cdxgen-plugins-bin/pull/282) for 4.5.0, with cdxgen's unknown-OID name fallback still to land with #4955 to #4957), [cdxgen-plugins-bin#277](https://github.com/cdxgen/cdxgen-plugins-bin/issues/277) (enclosing function on crypto items; closed in golem by [cdxgen-plugins-bin#282](https://github.com/cdxgen/cdxgen-plugins-bin/pull/282) for 4.5.0, with the atom-tools golden in [atom-tools#113](https://github.com/AppThreat/atom-tools/issues/113)), [cdxgen-plugins-bin#278](https://github.com/cdxgen/cdxgen-plugins-bin/issues/278) (non-constant-time comparisons of MACs, hashes and signatures) and [cdxgen-plugins-bin#280](https://github.com/cdxgen/cdxgen-plugins-bin/issues/280) (JWE, KMS key wrapping, OpenPGP and age). Milestone cdxgen-plugins-bin 4.5.0 for #276 and #277, 4.6.0 or later for the rest.
 
 ## Order of work
 
