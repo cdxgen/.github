@@ -1,0 +1,121 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/cdxgen/.github/blob/main/labs/case-manifest.schema.json",
+  "title": "Lab case manifest",
+  "description": "One entry per case of a lab: what the case is, how an oracle independent of the tool under test proved the expected answer, and what the output must and must not contain. Area-specific fields are allowed anywhere; this schema fixes only the shared ones. See labs/README.md.",
+  "type": "object",
+  "required": ["about", "cases"],
+  "properties": {
+    "about": {
+      "type": "string",
+      "description": "What the lab tests and how its fields are read, in a few sentences."
+    },
+    "authors": {
+      "type": "array",
+      "description": "The people who made the lab, kept when the lab is copied into a test suite.",
+      "items": {
+        "type": "object",
+        "required": ["name"],
+        "properties": {
+          "name": { "type": "string" },
+          "github": { "type": "string", "description": "GitHub login, without the @." }
+        }
+      }
+    },
+    "source": {
+      "type": "string",
+      "description": "Where the lab came from: a permalink pinned to a commit, or an issue or pull request URL."
+    },
+    "license": {
+      "type": "string",
+      "description": "SPDX license identifier of the lab's files."
+    },
+    "seed": {
+      "type": "string",
+      "description": "The fixed seed the generator uses, so that a second run writes the same bytes."
+    },
+    "generator": {
+      "type": "object",
+      "description": "How the inputs are written. Versions of the tools the generator used may be listed here as extra fields.",
+      "properties": {
+        "command": { "type": "string" },
+        "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+      }
+    },
+    "oracles": {
+      "type": "array",
+      "description": "The tools or sources that proved the expected answers, with their versions.",
+      "items": {
+        "type": "object",
+        "required": ["name"],
+        "properties": {
+          "name": { "type": "string" },
+          "version": { "type": "string" },
+          "description": { "type": "string" }
+        }
+      }
+    },
+    "axes": {
+      "type": "object",
+      "description": "For a grid: each axis name and the values it takes. Every case then has one value of each axis.",
+      "additionalProperties": {
+        "type": "array",
+        "minItems": 1
+      }
+    },
+    "cases": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/case" }
+    }
+  },
+  "$defs": {
+    "case": {
+      "type": "object",
+      "required": ["file", "expect"],
+      "properties": {
+        "file": {
+          "type": "string",
+          "description": "Path of the case's input, relative to the manifest."
+        },
+        "axes": {
+          "type": "object",
+          "description": "The value of each grid axis for this case."
+        },
+        "control": {
+          "type": "boolean",
+          "description": "True for a control: a case that exists to show what the output must not contain."
+        },
+        "oracle": {
+          "type": "object",
+          "description": "What each oracle found for this case, keyed by the oracle's name."
+        },
+        "expect": {
+          "type": "object",
+          "description": "Facts the output must contain, in fields the lab's area defines, and in mustNot the facts it must not contain.",
+          "properties": {
+            "mustNot": {
+              "type": "array",
+              "items": { "type": "string" }
+            }
+          }
+        },
+        "status": {
+          "enum": ["holds", "open"],
+          "default": "holds",
+          "description": "open marks a case whose expected output the tool does not produce yet; it needs an issue."
+        },
+        "issue": {
+          "type": "string",
+          "format": "uri",
+          "description": "The issue that tracks an open case."
+        }
+      },
+      "if": {
+        "properties": { "status": { "const": "open" } },
+        "required": ["status"]
+      },
+      "then": { "required": ["issue"] }
+    }
+  }
+}

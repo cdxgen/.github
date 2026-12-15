@@ -8,10 +8,35 @@ Thanks for helping out. This guide applies to every repository in the cdxgen org
 - Do not report security issues in public. See [SECURITY.md](SECURITY.md).
 - For larger changes, open an issue or a discussion first so we can agree on the approach before you put in the work.
 
+## What helps the project most
+
+The maintainers write most of their code with AI agents, so new code is rarely what holds the project back. What is scarce is evidence: proof, from a source other than cdxgen itself, that what cdxgen writes is right, complete and fast enough. Contributions of that kind are the ones we value most, and the ones we can act on fastest, because a maintainer can check a reproducer by running it.
+
+- **Labs.** A reproducible scenario: a script that generates the inputs, the exact command, what the output must and must not contain, and how you know. A lab is strongest when an independent oracle proves the expected answer (another parser, the package manager's own resolved tree, a runtime run of the code) and when it includes controls, such as files that mention an algorithm without using it, or packages that must not appear.
+- **Gap analysis.** A comparison of cdxgen against something outside it: a specification such as CycloneDX, a standard such as a NIST publication, or what an ecosystem's own tools report. The result is a table of what is missing or wrong, with a reproducer for each gap.
+- **Adversarial review.** Take a change that has landed, or a release candidate, and try to break what it claims. Say what you tried even when nothing broke. Reviews of our own tests and fixtures are welcome too.
+- **Synthetic and differential tests.** Generators that write many unusual inputs from a few axes (a grid), and runs that compare cdxgen with another tool and report where they disagree.
+- **Performance profiles.** Wall time, peak memory and output size on a real project, with the versions and the shape of the input, and where the time goes if you can tell. A proposed speed-up should show that the output did not change.
+- **Test data.** Public projects, lockfiles, certificates or binaries that cdxgen handles badly, with their licence, pinned by commit or digest.
+
+Each of these has an issue form. [labs/README.md](labs/README.md) describes the lab format, and [labs/EXAMPLES.md](labs/EXAMPLES.md) lists reports from the community that show what good evidence looks like. A lab can live in your own repository, where you keep the credit and the audience for it. Link to it with a permalink pinned to a commit.
+
+Reports without a working reproducer, and reports that only restate a tool's output, may be closed without review. Security vulnerabilities still go through [SECURITY.md](SECURITY.md), never a public lab.
+
+## How contributions are recognised
+
+- Every commit that uses your report, lab, review or data credits you with a `Reported-by` or `Helped-by` line (see below), and the release notes thank everyone credited in that release.
+- A lab that becomes part of the test suite keeps your name in its manifest and fixture, with a link to where it came from.
+- Labels show where a contribution stands: `confirmed` when a maintainer has reproduced it, `promoted-to-test` when it runs in the test suite, and `retest-wanted` when the maintainers ask lab authors to run their labs against a release candidate. `good-first-lab` marks an area that needs a lab, with suggested axes and an oracle.
+- People who contribute evidence regularly are invited to help triage, and later to review changes in the areas they know.
+
+What counts is the value of the evidence, not the number of issues. A report that finds a serious, new problem, proves the expected answer independently, includes controls and becomes a test is worth far more than many small ones. Duplicates and reports that cannot be reproduced do not count.
+
 ## Pull requests
 
 - Keep each pull request focused on one change, and explain what changed and why in plain words.
 - Add or update tests and documentation along with the change, and make sure the required checks pass.
+- A fix is easiest to review when it starts from a confirmed lab or report, and its tests include the lab's cases.
 
 ## Crediting others
 
