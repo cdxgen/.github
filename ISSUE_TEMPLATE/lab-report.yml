@@ -1,0 +1,110 @@
+name: "Lab report"
+description: "A reproducible test that shows wrong or missing output from the tool, with an independent oracle and controls"
+labels: ["lab"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for testing the tool. A lab is the fastest way to get a problem fixed: a maintainer can confirm it by running it. See [the lab format](https://github.com/cdxgen/.github/blob/main/labs/README.md) and [examples of good reports](https://github.com/cdxgen/.github/blob/main/labs/EXAMPLES.md). 
+  - type: textarea
+    id: what
+    attributes:
+      label: "What happens"
+      description: |
+        One or two paragraphs: what the output says, what it should say, and for which inputs.
+    validations:
+      required: true
+  - type: textarea
+    id: versions
+    attributes:
+      label: "Versions and environment"
+      description: |
+        Everything someone needs to get the same result: the tool's version or commit, how it was installed (package, binary or container image with its digest), the operating system and architecture, the runtime, and any flags or environment variables.
+      placeholder: |
+        Version or commit:
+        Installed from:
+        OS and architecture:
+        Runtime:
+        Flags and environment variables:
+    validations:
+      required: true
+  - type: textarea
+    id: lab
+    attributes:
+      label: "The lab"
+      description: |
+        Where the inputs are and the one command that runs the lab. Small labs can go here in full. For a larger lab, link to a folder pinned to a commit (not a branch) and give the SHA-256 of the files, the generator and its seed, and the licence.
+      placeholder: |
+        https://github.com/OWNER/REPO/tree/COMMIT/lab-folder
+    validations:
+      required: true
+  - type: textarea
+    id: oracle
+    attributes:
+      label: "How do you know the right answer?"
+      description: |
+        Name the source of the expected answer that is not the tool: another parser or library that reads the same input, the package manager's own output, a run of the code itself, or the text of a specification or standard. Give its version and what it said.
+    validations:
+      required: true
+  - type: textarea
+    id: controls
+    attributes:
+      label: "Controls"
+      description: |
+        Inputs next to the failing ones that the tool handles correctly, and inputs whose output must not contain something (a file that mentions something without using it, a package that is declared but not installed, a file that is not code). Say what the tool does with them.
+    validations:
+      required: true
+  - type: textarea
+    id: results
+    attributes:
+      label: "Expected and actual results"
+      description: |
+        One row per case or file is easiest to read. Paste the relevant part of the output, not the whole file.
+      placeholder: |
+        | Input | Expected (and the oracle that says so) | Actual |
+        | --- | --- | --- |
+        | | | |
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: "Why it matters"
+      description: |
+        Who reads this output, and what goes wrong for them. Cite a specification or standard if it defines the expected answer.
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: "Anything else"
+      description: |
+        Related issues, upstream reports, or what you suspect the cause is.
+    validations:
+      required: false
+  - type: dropdown
+    id: ai-use
+    attributes:
+      label: AI use
+      description: The level that fits how this report was made, as in CONTRIBUTING.md. AI is welcome; the evidence has to hold either way.
+      options:
+        - None
+        - "Assist: AI did part of the work"
+        - "Pair: AI and I did it together, and I understand it in detail"
+        - "Copilot: AI did the work and asked me for decisions along the way"
+        - "Auto: I set the task, and AI agents carried it through"
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you submit
+      options:
+        - label: "There is at least one control next to the failing cases."
+          required: true
+        - label: "The steps run from a clean checkout or a fresh image, as written here."
+          required: true
+        - label: "Nothing here is a live credential, a key that protects anything real, or anyone's personal data."
+          required: true
+        - label: "This is not a security vulnerability in the tool itself (those go through SECURITY.md, privately)."
+          required: true

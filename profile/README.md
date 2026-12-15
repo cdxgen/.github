@@ -21,6 +21,7 @@ npm install -g @cdxgen/cdxgen
 ## Getting involved
 
 - Ask questions and share ideas in [Discussions](https://github.com/cdxgen/cdxgen/discussions).
+- Labs, gap analyses, adversarial reviews and performance profiles help the project most. See [what helps the project most](https://github.com/cdxgen/.github/blob/main/CONTRIBUTING.md#what-helps-the-project-most) and the [lab format](https://github.com/cdxgen/.github/blob/main/labs/README.md).
 - Read the [contributing guide](https://github.com/cdxgen/.github/blob/main/CONTRIBUTING.md) before opening a pull request.
 - Report vulnerabilities privately, as described in the [security policy](https://github.com/cdxgen/.github/blob/main/SECURITY.md).
 
