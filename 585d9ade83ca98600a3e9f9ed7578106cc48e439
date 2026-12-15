@@ -1,0 +1,21 @@
+plans/cdxgen-pqc-transition.md
+  s_06446557cc0487::t_270ed4b2bee3fb 96
+  s_06446557cc0487::t_76bc95ddc786ae 148
+  s_06446557cc0487::t_2bc6a301937589 52,56,60,64,68,72
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "585d9ade83ca98600a3e9f9ed7578106cc48e439",
+  "prompts": {},
+  "sessions": {
+    "s_06446557cc0487": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "sess_9226579a-4142-47e2-884e-62607e324de0",
+        "model": "GLM-5.3-Flash"
+      },
+      "human_author": "Team AppThreat <cloud@appthreat.com>"
+    }
+  }
+}
