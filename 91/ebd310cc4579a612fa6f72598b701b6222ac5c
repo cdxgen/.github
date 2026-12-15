@@ -1,0 +1,39 @@
+labs/EXAMPLES.md
+  s_043a950d1b80e0::t_5aeda306aab930 1-12,15-17,20-22,24-26,28-45
+  s_043a950d1b80e0::t_d27e60e3c60205 13-14,18-19,23,27
+profile/README.md
+  s_043a950d1b80e0::t_6beed53d8ef9f5 24
+labs/README.md
+  s_043a950d1b80e0::t_a1047d3d845701 5
+  s_043a950d1b80e0::t_f157f8eb063724 1-4,6-47
+CONTRIBUTING.md
+  s_043a950d1b80e0::t_642dc37fbb87b4 11-34,39
+README.md
+  s_043a950d1b80e0::t_6beed53d8ef9f5 12-13
+labs/case-manifest.schema.json
+  s_043a950d1b80e0::t_eca4b4ccfc7f50 1-121
+ISSUE_TEMPLATE/adversarial-review.yml
+  s_043a950d1b80e0::t_a765ecb9d46fa3 1-88
+ISSUE_TEMPLATE/gap-analysis.yml
+  s_043a950d1b80e0::t_523279eddd9529 1-82
+ISSUE_TEMPLATE/lab-report.yml
+  s_043a950d1b80e0::t_48660fe6c5049e 1-110
+ISSUE_TEMPLATE/performance-profile.yml
+  s_043a950d1b80e0::t_14985a4a6195e8 1-93
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "91ebd310cc4579a612fa6f72598b701b6222ac5c",
+  "prompts": {},
+  "sessions": {
+    "s_043a950d1b80e0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2ecadb84-b8ea-4f98-b380-c770ca788302",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Prabhu Subramanian <prabhu@appthreat.com>"
+    }
+  }
+}
