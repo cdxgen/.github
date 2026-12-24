@@ -5,7 +5,7 @@
 | Epic | https://github.com/cdxgen/cdxgen-plugins-bin/issues/172 |
 | Owner | @prabhu |
 | AI use | Pair |
-| Corpus | `plugins-memory-safety.corpus.json`, added with the corpus deliverable of [plugins-memory-safety.md](plugins-memory-safety.md) |
+| Corpus | [plugins-memory-safety.corpus.json](plugins-memory-safety.corpus.json), described in [plugins-memory-safety.md](plugins-memory-safety.md) |
 
 Part of [plugins-memory-safety.md](plugins-memory-safety.md), which describes the shared finding contract, the corpus arms and the cdxgen integration.
 
