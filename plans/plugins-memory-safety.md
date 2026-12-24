@@ -5,7 +5,7 @@
 | Epic | https://github.com/cdxgen/cdxgen-plugins-bin/issues/170 |
 | Owner | @prabhu |
 | AI use | Pair |
-| Corpus | `plugins-memory-safety.corpus.json`, added with D1 once the first items are stored |
+| Corpus | [plugins-memory-safety.corpus.json](plugins-memory-safety.corpus.json), fetched and checked with [plugins-memory-safety-corpus.py](plugins-memory-safety-corpus.py) |
 
 ## Why
 

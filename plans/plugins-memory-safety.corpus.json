@@ -1,0 +1,372 @@
+{
+  "plan": "plugins-memory-safety.md",
+  "items": [
+    {
+      "name": "rusi/memsafe-send",
+      "description": "Hand-written fixture pair set for the rusi memory-safety rules: bad functions with @expect markers, good twins with @nofinding markers.",
+      "source": "https://github.com/cdxgen/cdxgen-plugins-bin at commit 1c782047f02bc8cade6723359d3c04ada97a574a, folder thirdparty/rusi/fixtures/memsafe-send",
+      "sha256": "30a6458744b152d5c07ce0635e1166bed3a17c2e2a7df4246db6766bb4f2ac43",
+      "sizeBytes": 1790,
+      "license": "Apache-2.0",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/cdxgen/cdxgen-plugins-bin/tree/1c782047f02bc8cade6723359d3c04ada97a574a/thirdparty/rusi/fixtures/memsafe-send"
+      }
+    },
+    {
+      "name": "rusi/memsafe-trust",
+      "description": "Hand-written fixture pair set for the rusi memory-safety rules: bad functions with @expect markers, good twins with @nofinding markers.",
+      "source": "https://github.com/cdxgen/cdxgen-plugins-bin at commit 1c782047f02bc8cade6723359d3c04ada97a574a, folder thirdparty/rusi/fixtures/memsafe-trust",
+      "sha256": "7ae06c45db40c5205ddfb46a15c6b6926e411459e2538378fdf026c08ff925a7",
+      "sizeBytes": 3590,
+      "license": "Apache-2.0",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/cdxgen/cdxgen-plugins-bin/tree/1c782047f02bc8cade6723359d3c04ada97a574a/thirdparty/rusi/fixtures/memsafe-trust"
+      }
+    },
+    {
+      "name": "rusi/memsafe-panic",
+      "description": "Hand-written fixture pair set for the rusi memory-safety rules: bad functions with @expect markers, good twins with @nofinding markers.",
+      "source": "https://github.com/cdxgen/cdxgen-plugins-bin at commit 1c782047f02bc8cade6723359d3c04ada97a574a, folder thirdparty/rusi/fixtures/memsafe-panic",
+      "sha256": "571d4f647018bd2145f9f5d736a2ad3286438a9129fd96810319eb9cb876efe5",
+      "sizeBytes": 4545,
+      "license": "Apache-2.0",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/cdxgen/cdxgen-plugins-bin/tree/1c782047f02bc8cade6723359d3c04ada97a574a/thirdparty/rusi/fixtures/memsafe-panic"
+      }
+    },
+    {
+      "name": "rusi/memsafe-sys",
+      "description": "Hand-written fixture pair set for the rusi memory-safety rules: bad functions with @expect markers, good twins with @nofinding markers.",
+      "source": "https://github.com/cdxgen/cdxgen-plugins-bin at commit 1c782047f02bc8cade6723359d3c04ada97a574a, folder thirdparty/rusi/fixtures/memsafe-sys",
+      "sha256": "de5c0a08c07b1cccbbc224b2d554108a259dea7c500f1ce6b15b059e03785224",
+      "sizeBytes": 3332,
+      "license": "Apache-2.0",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/cdxgen/cdxgen-plugins-bin/tree/1c782047f02bc8cade6723359d3c04ada97a574a/thirdparty/rusi/fixtures/memsafe-sys"
+      }
+    },
+    {
+      "name": "rust/arrayvec",
+      "source": "https://github.com/bluss/arrayvec at commit f1a57539648565150cace9873f86240a7186aa0e",
+      "sha256": "1848cd47d1b3f2493ef8682e09fa5777868d3461d5530172090c4e6a00d3f08b",
+      "sizeBytes": 134387,
+      "license": "MIT OR Apache-2.0",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/bluss/arrayvec/tree/f1a57539648565150cace9873f86240a7186aa0e"
+      }
+    },
+    {
+      "name": "rust/bytes",
+      "source": "https://github.com/tokio-rs/bytes at commit 67edc2b999d669eb4f471aff576e213dbcb58871",
+      "sha256": "89088430ec9607fd5a2044ef708f83623c5711ea94fe511028d9c6a188335dff",
+      "sizeBytes": 422646,
+      "license": "MIT",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/tokio-rs/bytes/tree/67edc2b999d669eb4f471aff576e213dbcb58871"
+      }
+    },
+    {
+      "name": "rust/crossbeam",
+      "source": "https://github.com/crossbeam-rs/crossbeam at commit 8593c6ade93a8cbc84c1c67635f01a41cc19802f",
+      "sha256": "e9744bca0e228168ebfdb7325e71f4624747a77ade3ba9c50bcd9f4cc3fcbde9",
+      "sizeBytes": 1685621,
+      "license": "MIT OR Apache-2.0",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/crossbeam-rs/crossbeam/tree/8593c6ade93a8cbc84c1c67635f01a41cc19802f"
+      }
+    },
+    {
+      "name": "rust/hashbrown",
+      "source": "https://github.com/rust-lang/hashbrown at commit f5c588ae047169f30474a541668cc1a57cab2650",
+      "sha256": "389dfd89e66036b44304326d83ae9f0de8f9b10a02df24363962c69a3137a802",
+      "sizeBytes": 880033,
+      "license": "MIT OR Apache-2.0",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/rust-lang/hashbrown/tree/f5c588ae047169f30474a541668cc1a57cab2650"
+      }
+    },
+    {
+      "name": "rust/indexmap",
+      "source": "https://github.com/indexmap-rs/indexmap at commit 41a870887c4c77adf665886e63df08f406bfe37a",
+      "sha256": "19590e338aa06076ed5c5921040b487a025f73b0fc3745749d9f6fe6f9a2a3c4",
+      "sizeBytes": 526966,
+      "license": "Apache-2.0 OR MIT",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/indexmap-rs/indexmap/tree/41a870887c4c77adf665886e63df08f406bfe37a"
+      }
+    },
+    {
+      "name": "rust/memchr",
+      "source": "https://github.com/BurntSushi/memchr at commit bd6068c30e9074a90c285e47912fa0b047d07597",
+      "sha256": "4be52b67af949476438dd2c19a51819d99684400097ba784936fe71a4c18c9c6",
+      "sizeBytes": 48160715,
+      "license": "Unlicense OR MIT",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/BurntSushi/memchr/tree/bd6068c30e9074a90c285e47912fa0b047d07597"
+      }
+    },
+    {
+      "name": "rust/parking_lot",
+      "source": "https://github.com/Amanieu/parking_lot at commit 85827ffa2ffb0b60d416e2e2a091f36b0e8e5a91",
+      "sha256": "507625a6ca1833a03a0b92904033e3bc4860100565bb13308a4edb28a7598835",
+      "sizeBytes": 693871,
+      "license": "MIT OR Apache-2.0",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/Amanieu/parking_lot/tree/85827ffa2ffb0b60d416e2e2a091f36b0e8e5a91"
+      }
+    },
+    {
+      "name": "rust/regex-automata",
+      "source": "https://github.com/rust-lang/regex at commit fde4946d4a3cb367338a21493ec91ec7106a12b4",
+      "sha256": "81e44ef0001155d19bef30909e000d7197ab185ba36bd64e60076798311e0e9d",
+      "sizeBytes": 8483753,
+      "license": "MIT OR Apache-2.0",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/rust-lang/regex/tree/fde4946d4a3cb367338a21493ec91ec7106a12b4"
+      }
+    },
+    {
+      "name": "rust/smallvec",
+      "source": "https://github.com/servo/rust-smallvec at commit f5f57e05a41f314aea65bf5526adea0f442cc72d",
+      "sha256": "8a9f199acd2fab0dd195c0dc65432d2fe7a217efc5a65a4e33f60bb26d0dcdce",
+      "sizeBytes": 275455,
+      "license": "MIT",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/servo/rust-smallvec/tree/f5f57e05a41f314aea65bf5526adea0f442cc72d"
+      }
+    },
+    {
+      "name": "rust/tokio",
+      "source": "https://github.com/tokio-rs/tokio at commit d64421a1fcd56d17b6a6347935246fbd22052b74",
+      "sha256": "4e5b28402b80b7b2fa7308517e62ead0149631be86b3dd1c1b319ef44f0b44fb",
+      "sizeBytes": 6523303,
+      "license": "MIT",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/tokio-rs/tokio/tree/d64421a1fcd56d17b6a6347935246fbd22052b74"
+      }
+    },
+    {
+      "name": "go/badger",
+      "source": "https://github.com/dgraph-io/badger at commit 78b99b8b0f014b539455186404697a0ff58c55f2",
+      "sha256": "b94e26b2aaec61c61acabe8d4af8e0b725d667ccdca560ae955392bfb5c481f0",
+      "sizeBytes": 1364253,
+      "license": "Apache-2.0",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/dgraph-io/badger/tree/78b99b8b0f014b539455186404697a0ff58c55f2"
+      }
+    },
+    {
+      "name": "go/confluent-kafka-go",
+      "source": "https://github.com/confluentinc/confluent-kafka-go at commit eb0eb146321701ab7d90873f6856bc173628683a",
+      "sha256": "5aab6b311e6c2b2bbaccfc6094381cb39406e0ad42bf7dd0df2722992104ac3f",
+      "sizeBytes": 170770500,
+      "license": "Apache-2.0",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/confluentinc/confluent-kafka-go/tree/eb0eb146321701ab7d90873f6856bc173628683a"
+      }
+    },
+    {
+      "name": "go/ebpf",
+      "source": "https://github.com/cilium/ebpf at commit 862b60f0fc9352a90d8ea58a2521aebce619cf88",
+      "sha256": "d41150a350d80714e46989a2bb942e22f19242b1d6a8b59f6d82b46b731f6d58",
+      "sizeBytes": 4677359,
+      "license": "MIT",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/cilium/ebpf/tree/862b60f0fc9352a90d8ea58a2521aebce619cf88"
+      }
+    },
+    {
+      "name": "go/fasthttp",
+      "source": "https://github.com/valyala/fasthttp at commit a604c744a4f530885087bfef323bd55ec53b51ad",
+      "sha256": "dfa39a0c7cbb32e0b3c520411c59a3623d5bed05c02629234073e1a191c37837",
+      "sizeBytes": 2970766,
+      "license": "MIT",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/valyala/fasthttp/tree/a604c744a4f530885087bfef323bd55ec53b51ad"
+      }
+    },
+    {
+      "name": "go/go-sqlite3",
+      "source": "https://github.com/mattn/go-sqlite3 at commit 8ff398bed68d13ffdacad010ad6f65c6993de6b2",
+      "sha256": "15de1ae0d8a97b04a36ba13fb81bb85e0877a3ea8e361b7ceaeaf266d1d7f1d6",
+      "sizeBytes": 10842396,
+      "license": "MIT",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/mattn/go-sqlite3/tree/8ff398bed68d13ffdacad010ad6f65c6993de6b2"
+      }
+    },
+    {
+      "name": "go/gocv",
+      "source": "https://github.com/hybridgroup/gocv at commit 66d42ed1018587785c0e6a50294935a25b6e60e4",
+      "sha256": "cf75c6495e59e17ed2e76495df607ebe2fdf807c71dcc096c1bb21df6be2d751",
+      "sizeBytes": 11472077,
+      "license": "Apache-2.0",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/hybridgroup/gocv/tree/66d42ed1018587785c0e6a50294935a25b6e60e4"
+      }
+    },
+    {
+      "name": "go/gopacket",
+      "source": "https://github.com/gopacket/gopacket at commit 3c375ada4973ca3da025bf6cdc57ab860177372f",
+      "sha256": "9a0283a4f9115a25cc388808863e5c1aa70f842790b91c5a8010975471e2c7c5",
+      "sizeBytes": 14270994,
+      "license": "BSD-3-Clause",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/gopacket/gopacket/tree/3c375ada4973ca3da025bf6cdc57ab860177372f"
+      }
+    },
+    {
+      "name": "go/minio",
+      "source": "https://github.com/minio/minio at commit 7aac2a2c5b7c882e68c1ce017d8256be2feea27f",
+      "sha256": "3318a308c48015b6a1f64e368bcde2bfa4cb02a75ac7e9097a908bfc9fda8d64",
+      "sizeBytes": 37928584,
+      "license": "AGPL-3.0-or-later",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/minio/minio/tree/7aac2a2c5b7c882e68c1ce017d8256be2feea27f"
+      }
+    },
+    {
+      "name": "go/purego",
+      "source": "https://github.com/ebitengine/purego at commit 819b54d8a7a23424e652868000badfc730b2c3e1",
+      "sha256": "d26562c4211f3f403c7881cabaf83f8f5c906e7e174e382ab7248cab9f37b79e",
+      "sizeBytes": 1526666,
+      "license": "Apache-2.0",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/ebitengine/purego/tree/819b54d8a7a23424e652868000badfc730b2c3e1"
+      }
+    },
+    {
+      "name": "go/sonic",
+      "source": "https://github.com/bytedance/sonic at commit 4640e45556c461204b438560cdb0ee80ad225790",
+      "sha256": "35c859961c09936c0ebfd51a031f29d48258221d0d12266a1752d51c7311cd59",
+      "sizeBytes": 18788920,
+      "license": "Apache-2.0",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/bytedance/sonic/tree/4640e45556c461204b438560cdb0ee80ad225790"
+      }
+    },
+    {
+      "name": "jvm/KaMPKit",
+      "source": "https://github.com/touchlab/KaMPKit at commit 4af02006be4be589e6848f097a92d97539300821",
+      "sha256": "ca346c30662d9c154ff3dadd164943b39915201b197d9def092658fa5dc4e1f3",
+      "sizeBytes": 1156913,
+      "license": "Apache-2.0",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/touchlab/KaMPKit/tree/4af02006be4be589e6848f097a92d97539300821"
+      }
+    },
+    {
+      "name": "jvm/jna",
+      "source": "https://github.com/java-native-access/jna at commit 962070bf3758ebc6c89ce19a01180cd74ee6addc",
+      "sha256": "db6eed8020313a0439cba6c8fc60bc21f8e40a996834e21b1ab9d7857b2a32c3",
+      "sizeBytes": 140377135,
+      "license": "Apache-2.0 OR LGPL-2.1-or-later",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/java-native-access/jna/tree/962070bf3758ebc6c89ce19a01180cd74ee6addc"
+      }
+    },
+    {
+      "name": "jvm/kotlinx-io",
+      "source": "https://github.com/Kotlin/kotlinx-io at commit 6dd18cd2725ae89607f81ae315a6b3d6d50f6bf8",
+      "sha256": "ded5111ab72cb408deb05c230cbc704f0dbf8a79e45811da465913de349e3a53",
+      "sizeBytes": 1239214,
+      "license": "Apache-2.0",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/Kotlin/kotlinx-io/tree/6dd18cd2725ae89607f81ae315a6b3d6d50f6bf8"
+      }
+    },
+    {
+      "name": "jvm/lwjgl3",
+      "source": "https://github.com/LWJGL/lwjgl3 at commit 8adda2367a10f0283ba7ac27a2222fcf7fc67212",
+      "sha256": "982790803fca52deed436b43392ba4ee0f965667207be07a1a36b079168b54a4",
+      "sizeBytes": 108740863,
+      "license": "BSD-3-Clause",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/LWJGL/lwjgl3/tree/8adda2367a10f0283ba7ac27a2222fcf7fc67212"
+      }
+    },
+    {
+      "name": "jvm/lz4-java",
+      "source": "https://github.com/lz4/lz4-java at commit be9ce5759ec6cce99544c7112e434be11aedb1a8",
+      "sha256": "08ed90b25b370c0e85a2596b2db70ba7477299642900306006d6deec0b99d180",
+      "sizeBytes": 3446723,
+      "license": "Apache-2.0",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/lz4/lz4-java/tree/be9ce5759ec6cce99544c7112e434be11aedb1a8"
+      }
+    },
+    {
+      "name": "jvm/netty",
+      "source": "https://github.com/netty/netty at commit 879ff3422755ac90cfd6d6299b8084ace52c179c",
+      "sha256": "c134a3c0fd27f06270315af5b70569157b8da788e6826144091ec2e7a11a23e5",
+      "sizeBytes": 28994996,
+      "license": "Apache-2.0",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/netty/netty/tree/879ff3422755ac90cfd6d6299b8084ace52c179c"
+      }
+    },
+    {
+      "name": "jvm/snappy-java",
+      "source": "https://github.com/xerial/snappy-java at commit 1c25ebe282b533e0317eadf3c3ccb9de1245c083",
+      "sha256": "951647e49606cc3c9036475fe0d4bf4f49875a45e001cbf97861635118d8a7e1",
+      "sizeBytes": 12209908,
+      "license": "Apache-2.0",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/xerial/snappy-java/tree/1c25ebe282b533e0317eadf3c3ccb9de1245c083"
+      }
+    },
+    {
+      "name": "jvm/sqlite-jdbc",
+      "source": "https://github.com/xerial/sqlite-jdbc at commit 6c0d4a2aef273257d3d15d4ab06a36393702f64b",
+      "sha256": "2f51e7b9bd7ab8d430711c3bd56df5fea19450e938d7ae97d1500209d9b16ad9",
+      "sizeBytes": 31962728,
+      "license": "Apache-2.0",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/xerial/sqlite-jdbc/tree/6c0d4a2aef273257d3d15d4ab06a36393702f64b"
+      }
+    },
+    {
+      "name": "jvm/zstd-jni",
+      "source": "https://github.com/luben/zstd-jni at commit 408f59574b88eb43c87f4e0f1845b62c35c5edd7",
+      "sha256": "f473e3bc09914d0565dc7fa3f154f191eb87d32d84b248456368135b8a334bd6",
+      "sizeBytes": 31863389,
+      "license": "BSD-2-Clause",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/luben/zstd-jni/tree/408f59574b88eb43c87f4e0f1845b62c35c5edd7"
+      }
+    }
+  ]
+}
