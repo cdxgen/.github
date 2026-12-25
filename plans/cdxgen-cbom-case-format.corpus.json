@@ -1,0 +1,252 @@
+{
+  "plan": "cdxgen-cbom-case-format.md",
+  "items": [
+    {
+      "name": "lab 018 generator",
+      "description": "Writes the RSA grid: 8 calls x 16 ways to reach the function x 16 ways to write the name or the options, and the extra cases.",
+      "source": "appseclab-io/notes, commit f3d0eb7d6e538a3061bdf440562bc6cc4f5b90eb",
+      "sha256": "3cb290b942b22a2d719bf25e416ddfe4743c9343e2a9d56847b8731285309f8c",
+      "sizeBytes": 49708,
+      "license": "MIT",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/appseclab-io/notes/blob/f3d0eb7d6e538a3061bdf440562bc6cc4f5b90eb/001-099/018-rsa-written-2048-ways/generate.mjs"
+      },
+      "containsPersonalData": false
+    },
+    {
+      "name": "lab 018 manifest",
+      "description": "One entry per case, with what it must do when run and what a CBOM should say of it.",
+      "source": "appseclab-io/notes, commit f3d0eb7d6e538a3061bdf440562bc6cc4f5b90eb",
+      "sha256": "cea63e36c7081121787c8211f65bdc8bc9440958a09aecac2a153f2d99c552b5",
+      "sizeBytes": 391201,
+      "license": "MIT",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/appseclab-io/notes/blob/f3d0eb7d6e538a3061bdf440562bc6cc4f5b90eb/001-099/018-rsa-written-2048-ways/manifest.json"
+      },
+      "containsPersonalData": false
+    },
+    {
+      "name": "lab 018 oracle",
+      "description": "Runs every case with keys made in memory and checks the padding, the digest, the key size and the algorithm of a token.",
+      "source": "appseclab-io/notes, commit f3d0eb7d6e538a3061bdf440562bc6cc4f5b90eb",
+      "sha256": "bd1a12ae562c389ce03828abfe6726601e62acbeb1ed65cdc061bf84c5708ffd",
+      "sizeBytes": 7388,
+      "license": "MIT",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/appseclab-io/notes/blob/f3d0eb7d6e538a3061bdf440562bc6cc4f5b90eb/001-099/018-rsa-written-2048-ways/oracle.mjs"
+      },
+      "containsPersonalData": false
+    },
+    {
+      "name": "lab 020 generator",
+      "description": "Writes the 1,024 key and certificate files: 16 RSA keys x 8 byte forms x 8 file kinds. Keys are new on each run.",
+      "source": "appseclab-io/notes, commit f3d0eb7d6e538a3061bdf440562bc6cc4f5b90eb",
+      "sha256": "4f7b9b5fa6b5d7b5dc4cec8f9bf5b3dbdb27f9e9e80adf5c7b3fc239557691b8",
+      "sizeBytes": 16734,
+      "license": "MIT",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/appseclab-io/notes/blob/f3d0eb7d6e538a3061bdf440562bc6cc4f5b90eb/001-099/020-weak-and-malformed-rsa-keys/make-grid.py"
+      },
+      "containsPersonalData": false
+    },
+    {
+      "name": "lab 020 readers",
+      "description": "What OpenSSL, LibreSSL and pyca/cryptography read from each file.",
+      "source": "appseclab-io/notes, commit f3d0eb7d6e538a3061bdf440562bc6cc4f5b90eb",
+      "sha256": "d82b4b5a3ded8044eecfd70bb933e3f27e209728373575073427d11075b811a7",
+      "sizeBytes": 6778,
+      "license": "MIT",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/appseclab-io/notes/blob/f3d0eb7d6e538a3061bdf440562bc6cc4f5b90eb/001-099/020-weak-and-malformed-rsa-keys/readers.py"
+      },
+      "containsPersonalData": false
+    },
+    {
+      "name": "lab 020 Node.js reader",
+      "description": "What Node.js reads from each file.",
+      "source": "appseclab-io/notes, commit f3d0eb7d6e538a3061bdf440562bc6cc4f5b90eb",
+      "sha256": "3ab3bbcff7776efe11be99d63b3a4bf509b1d6607df73350314c516a87af7da3",
+      "sizeBytes": 2319,
+      "license": "MIT",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/appseclab-io/notes/blob/f3d0eb7d6e538a3061bdf440562bc6cc4f5b90eb/001-099/020-weak-and-malformed-rsa-keys/readers-node.mjs"
+      },
+      "containsPersonalData": false
+    },
+    {
+      "name": "lab 020 comparison",
+      "description": "Compares a CBOM of the grid with what the generator wrote.",
+      "source": "appseclab-io/notes, commit f3d0eb7d6e538a3061bdf440562bc6cc4f5b90eb",
+      "sha256": "0c3291a9628f85cc9461578aa1fdac3a85af9769891ba311a0470354fa993f41",
+      "sizeBytes": 24426,
+      "license": "MIT",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/appseclab-io/notes/blob/f3d0eb7d6e538a3061bdf440562bc6cc4f5b90eb/001-099/020-weak-and-malformed-rsa-keys/read-grid.py"
+      },
+      "containsPersonalData": false
+    },
+    {
+      "name": "lab 021 generator",
+      "description": "Writes the ML-KEM grid: 3 levels x 16 ways to reach the function x 16 ways to write the name, and the cases around it.",
+      "source": "appseclab-io/notes, commit f3d0eb7d6e538a3061bdf440562bc6cc4f5b90eb",
+      "sha256": "253a5277fc9dfcebe2340db0556ac2520f610c893b20574b84efcc16a499ce80",
+      "sizeBytes": 39123,
+      "license": "MIT",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/appseclab-io/notes/blob/f3d0eb7d6e538a3061bdf440562bc6cc4f5b90eb/001-099/021-ml-kem-written-768-ways/generate.mjs"
+      },
+      "containsPersonalData": false
+    },
+    {
+      "name": "lab 021 manifest",
+      "description": "One entry per case, with the family, level and NIST category it must give.",
+      "source": "appseclab-io/notes, commit f3d0eb7d6e538a3061bdf440562bc6cc4f5b90eb",
+      "sha256": "436caa37be1f3eee652c201abf021c73f3a44c64c82cab7a24c2a6747df866c5",
+      "sizeBytes": 215457,
+      "license": "MIT",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/appseclab-io/notes/blob/f3d0eb7d6e538a3061bdf440562bc6cc4f5b90eb/001-099/021-ml-kem-written-768-ways/manifest.json"
+      },
+      "containsPersonalData": false
+    },
+    {
+      "name": "lab 021 oracle",
+      "description": "Runs every case and reads the key it made three ways: its name in Node.js, its OID and size in its bytes, and the size of a ciphertext that must open.",
+      "source": "appseclab-io/notes, commit f3d0eb7d6e538a3061bdf440562bc6cc4f5b90eb",
+      "sha256": "bc252b3d7ec053373ce89de0673d8eb50cef2a1f02f042e0efcf3cf35ca361f2",
+      "sizeBytes": 16513,
+      "license": "MIT",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/appseclab-io/notes/blob/f3d0eb7d6e538a3061bdf440562bc6cc4f5b90eb/001-099/021-ml-kem-written-768-ways/oracle.mjs"
+      },
+      "containsPersonalData": false
+    },
+    {
+      "name": "lab 021 oracle check",
+      "description": "Thirteen cases changed on purpose, which the oracle must fail.",
+      "source": "appseclab-io/notes, commit f3d0eb7d6e538a3061bdf440562bc6cc4f5b90eb",
+      "sha256": "c9829d7f96d5be0195dd041384d17c176c7e0610ce451b771486647850c352aa",
+      "sizeBytes": 4235,
+      "license": "MIT",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/appseclab-io/notes/blob/f3d0eb7d6e538a3061bdf440562bc6cc4f5b90eb/001-099/021-ml-kem-written-768-ways/mutants.mjs"
+      },
+      "containsPersonalData": false
+    },
+    {
+      "name": "lab 020 junk.pub",
+      "description": "Open case: a PEM PUBLIC KEY block whose body (AAECAwQF) is not a key gets no mark.",
+      "source": "appseclab-io/notes, commit f3d0eb7d6e538a3061bdf440562bc6cc4f5b90eb",
+      "sha256": "abdaf6e19d18db943caff150a844168cd45b538c2420d2195887d6a63a591001",
+      "sizeBytes": 61,
+      "license": "MIT",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/appseclab-io/notes/blob/f3d0eb7d6e538a3061bdf440562bc6cc4f5b90eb/001-099/020-weak-and-malformed-rsa-keys/retest/fixtures/junk.pub"
+      },
+      "containsPersonalData": false
+    },
+    {
+      "name": "lab 020 junk.crt",
+      "description": "Control: a CERTIFICATE block with the same bytes, marked unreadable today.",
+      "source": "appseclab-io/notes, commit f3d0eb7d6e538a3061bdf440562bc6cc4f5b90eb",
+      "sha256": "05e3ab498698e627b03079c294e79ff90cefd8e5b07ded9afe1bae07e52e61e3",
+      "sizeBytes": 63,
+      "license": "MIT",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/appseclab-io/notes/blob/f3d0eb7d6e538a3061bdf440562bc6cc4f5b90eb/001-099/020-weak-and-malformed-rsa-keys/retest/fixtures/junk.crt"
+      },
+      "containsPersonalData": false
+    },
+    {
+      "name": "lab 020 rsa-pss.crt",
+      "description": "Open case: RSA-PSS certificate, cdx:crypto:algorithm=0 with the plugin.",
+      "source": "appseclab-io/notes, commit f3d0eb7d6e538a3061bdf440562bc6cc4f5b90eb",
+      "sha256": "ab37a3687fbf46b4bc3b0b122d1873429eac6af0840247d6a65ecf66551e907b",
+      "sizeBytes": 1208,
+      "license": "MIT",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/appseclab-io/notes/blob/f3d0eb7d6e538a3061bdf440562bc6cc4f5b90eb/001-099/020-weak-and-malformed-rsa-keys/retest/fixtures/rsa-pss.crt"
+      },
+      "containsPersonalData": false
+    },
+    {
+      "name": "lab 020 ed448.crt",
+      "description": "Open case: Ed448 certificate, cdx:crypto:algorithm=0 with the plugin.",
+      "source": "appseclab-io/notes, commit f3d0eb7d6e538a3061bdf440562bc6cc4f5b90eb",
+      "sha256": "85ae979eb6fb3b8f9fa5e2f61479552a3c3080240597d2105bcf25437ba835b9",
+      "sizeBytes": 542,
+      "license": "MIT",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/appseclab-io/notes/blob/f3d0eb7d6e538a3061bdf440562bc6cc4f5b90eb/001-099/020-weak-and-malformed-rsa-keys/retest/fixtures/ed448.crt"
+      },
+      "containsPersonalData": false
+    },
+    {
+      "name": "lab 020 SLH-DSA-SHA2-128s.crt",
+      "description": "Open case: SLH-DSA-SHA2-128s certificate, cdx:crypto:algorithm=0 with the plugin.",
+      "source": "appseclab-io/notes, commit f3d0eb7d6e538a3061bdf440562bc6cc4f5b90eb",
+      "sha256": "e71ebb638dc1326a0f3bf70960d07e00922e259c23ab151a3d86097b43a07083",
+      "sizeBytes": 11052,
+      "license": "MIT",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/appseclab-io/notes/blob/f3d0eb7d6e538a3061bdf440562bc6cc4f5b90eb/001-099/020-weak-and-malformed-rsa-keys/retest/fixtures/SLH-DSA-SHA2-128s.crt"
+      },
+      "containsPersonalData": false
+    },
+    {
+      "name": "lab 020 ed25519.crt",
+      "description": "Control: Ed25519 certificate, named correctly today.",
+      "source": "appseclab-io/notes, commit f3d0eb7d6e538a3061bdf440562bc6cc4f5b90eb",
+      "sha256": "edb31b7bcf47e9888241c1f3565fe8800a8d2090958af33471ff318f9a55cc46",
+      "sizeBytes": 449,
+      "license": "MIT",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/appseclab-io/notes/blob/f3d0eb7d6e538a3061bdf440562bc6cc4f5b90eb/001-099/020-weak-and-malformed-rsa-keys/retest/fixtures/ed25519.crt"
+      },
+      "containsPersonalData": false
+    },
+    {
+      "name": "lab 020 ML-DSA-44.crt",
+      "description": "Control: ML-DSA-44 certificate, named correctly today.",
+      "source": "appseclab-io/notes, commit f3d0eb7d6e538a3061bdf440562bc6cc4f5b90eb",
+      "sha256": "08a6012f8f175fbc2a338379466dad583faa528aae1a706d638bba12eaa769f5",
+      "sizeBytes": 5409,
+      "license": "MIT",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/appseclab-io/notes/blob/f3d0eb7d6e538a3061bdf440562bc6cc4f5b90eb/001-099/020-weak-and-malformed-rsa-keys/retest/fixtures/ML-DSA-44.crt"
+      },
+      "containsPersonalData": false
+    },
+    {
+      "name": "lab 020 retest of 3 December 2026",
+      "description": "The grid on cdxgen master bb02c6c with trustinspector from main 206a419, against 13.9.0 and the other sets.",
+      "source": "appseclab-io/notes, commit f3d0eb7d6e538a3061bdf440562bc6cc4f5b90eb",
+      "sha256": "33adac99985503c7819aeb872c6c784e923d26deb330aacbb01e3e6903ab70ee",
+      "sizeBytes": 16120,
+      "license": "MIT",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/appseclab-io/notes/blob/f3d0eb7d6e538a3061bdf440562bc6cc4f5b90eb/001-099/020-weak-and-malformed-rsa-keys/retest/retest-tables.txt"
+      },
+      "containsPersonalData": false
+    }
+  ]
+}
