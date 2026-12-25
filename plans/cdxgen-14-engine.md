@@ -2,7 +2,7 @@
 
 | | |
 | --- | --- |
-| Epic | To be opened in cdxgen/cdxgen. Continues cdxgen/cdxgen#2066 |
+| Epic | https://github.com/cdxgen/cdxgen/issues/5161, which continues cdxgen/cdxgen#2066 |
 | Owner | To be assigned |
 | AI use | Pair |
 | Corpus | [cdxgen-14-accuracy.md](cdxgen-14-accuracy.md) |
@@ -91,29 +91,29 @@ All Rust parsers use `#![forbid(unsafe_code)]` in our own crates, `cargo-deny`, 
 
 ## Deliverables
 
-### D1. Bun test gaps closed, and a decision on worker threads
+### D1. Bun test gaps closed, and a decision on worker threads (cdxgen/cdxgen#5168)
 
-### D2. Bun builds of `hbom`, `obom` and `tracebom`
+### D2. Bun builds of `hbom`, `obom` and `tracebom` (cdxgen/cdxgen#5169)
 
-### D3. atom-parsetools as one executable
+### D3. atom-parsetools as one executable (AppThreat/atom-parsetools#124)
 
 Work in AppThreat/atom-parsetools, and possibly in atom.
 
-### D4. Bun builds of `cdxgen`, `cbom` and `saasbom`
+### D4. Bun builds of `cdxgen`, `cbom` and `saasbom` (cdxgen/cdxgen#5170)
 
-### D5. Bun as the default for the first eight targets, with `-node` builds kept
+### D5. Bun as the default for the first eight targets, with `-node` builds kept (cdxgen/cdxgen#5171)
 
-### D6. The rule for optional helpers
+### D6. The rule for optional helpers (cdxgen/cdxgen#5172)
 
 The text in `docs/DEPRECATIONS.md`, and a test that removes each helper and expects a `helper-missing` record.
 
-### D7. Container layer reader
+### D7. Container layer reader (cdxgen/cdxgen-plugins-bin#326)
 
 Done when components carry the layer that added them, file capabilities are reported for images with zstd layers, and output for gzip layers equals the JavaScript version's on the image corpus.
 
-### D8. Archive reader
+### D8. Archive reader (cdxgen/cdxgen-plugins-bin#327)
 
-### D9. File inventory, or a published measurement that says it is not worth building
+### D9. File inventory, or a published measurement that says it is not worth building (cdxgen/cdxgen-plugins-bin#328)
 
 ## Risks and open questions
 

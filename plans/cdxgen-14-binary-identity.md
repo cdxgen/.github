@@ -2,7 +2,7 @@
 
 | | |
 | --- | --- |
-| Epic | To be opened in cdxgen/cdxgen, with sub-issues in cdxgen-plugins-bin and AppThreat/blint-db |
+| Epic | https://github.com/cdxgen/cdxgen-plugins-bin/issues/325 |
 | Owner | To be assigned |
 | AI use | Pair |
 | Corpus | Part of [cdxgen-14-accuracy.md](cdxgen-14-accuracy.md) |
@@ -88,27 +88,27 @@ Proposed thresholds for 14.0.0, to be confirmed after the first measurement: pre
 
 ## Deliverables
 
-### D1. Rule pack format and builder
+### D1. Rule pack format and builder (AppThreat/blint-db#44)
 
 In blint-db, with the check against the whole corpus.
 
-### D2. `romi-ident` with tiers 1, 2 and 4
+### D2. `romi-ident` with tiers 1, 2 and 4 (cdxgen/cdxgen-plugins-bin#329)
 
 Depends on the romi foundation. This is the minimum for 14.0.0.
 
-### D3. cdxgen mapping
+### D3. cdxgen mapping (cdxgen/cdxgen#5174)
 
 Evidence, nesting, merging with blint and package databases, and no duplicates when a package already owns the file.
 
-### D4. Tier 3 fingerprints
+### D4. Tier 3 fingerprints (cdxgen/cdxgen-plugins-bin#330)
 
 May move to 14.1 without holding the release.
 
-### D5. Native code in wheels
+### D5. Native code in wheels (cdxgen/cdxgen#5175)
 
-### D6. Source maps and bundler names
+### D6. Source maps and bundler names (cdxgen/cdxgen#5176)
 
-### D7. Corpus and published results
+### D7. Corpus and published results (cdxgen/cdxgen#5173)
 
 ## Risks and open questions
 

@@ -2,7 +2,7 @@
 
 | | |
 | --- | --- |
-| Epic | To be opened in cdxgen/cdxgen |
+| Epic | https://github.com/cdxgen/cdxgen/issues/5162 |
 | Owner | To be assigned |
 | AI use | Pair |
 | Corpus | A hostile project suite, part of D5 |
@@ -94,29 +94,29 @@ cdxgen speaks contract 2 to the engine directly, through a small module, `lib/co
 
 ## Deliverables
 
-### D1. Contract 2 client
+### D1. Contract 2 client (cdxgen/cdxgen#5177)
 
 Tested with a fake engine that is old, killed, silent, or sends rubbish.
 
-### D2. Launcher and the analyse step, behind `--sandbox=on`
+### D2. Launcher and the analyse step, behind `--sandbox=on` (cdxgen/cdxgen#5178)
 
 Done when the golden projects give the same BOM with and without the sandbox on Linux and macOS.
 
-### D3. Acquire and deliver steps
+### D3. Acquire and deliver steps (cdxgen/cdxgen#5179)
 
 Done when a test proves that signing and upload keys are not readable in the analyse step.
 
-### D4. Secure mode default, the secure image and server mode
+### D4. Secure mode default, the secure image and server mode (cdxgen/cdxgen#5181)
 
 Includes a migration note for users of `cdxgen-secure`.
 
-### D5. Hostile project suite
+### D5. Hostile project suite (cdxgen/cdxgen#5180)
 
 One project per class of past advisory: a build script that reads `~/.ssh`, a link to `/proc/self/environ`, a config file that turns installs on, a lockfile that names an internal address, a planted tool on the `PATH`, an archive bomb, and a scan that tries to read another scan's files. Each must fail inside the sandbox even when cdxgen's own check for it is switched off.
 
-### D6. Move `--internal-registry-only` to the new client
+### D6. Move `--internal-registry-only` to the new client (cdxgen/cdxgen#5182)
 
-### D7. `cdxgen-secure` built with Bun
+### D7. `cdxgen-secure` built with Bun (cdxgen/cdxgen#5183)
 
 Needs the full Bun build of `cdxgen` from the engine plan. May move to 14.x.
 

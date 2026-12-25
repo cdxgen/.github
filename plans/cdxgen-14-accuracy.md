@@ -2,7 +2,7 @@
 
 | | |
 | --- | --- |
-| Epic | To be opened in cdxgen/cdxgen |
+| Epic | https://github.com/cdxgen/cdxgen/issues/5160 |
 | Owner | To be assigned |
 | AI use | Pair |
 | Corpus | `cdxgen-14-accuracy.corpus.json`, to be added with D3 |
@@ -97,23 +97,23 @@ Each major and minor release runs pinned versions of Syft and Trivy on the publi
 
 ## Deliverables
 
-### D1. Coverage records
+### D1. Coverage records (cdxgen/cdxgen#5163)
 
 The recorder, its closed set of reasons, and producers at every existing fallback, skip and limit. Done when a test for each reason shows a record, and a test proves the cap.
 
-### D2. Coverage in the BOM
+### D2. Coverage in the BOM (cdxgen/cdxgen#5166)
 
 Compositions, properties, the report file, `--fail-on-gap` and `docs/COVERAGE.md`. Done when BOMs validate at 1.6, 1.7 and 2.0, and golden files are regenerated in one separate commit.
 
-### D3. Corpus and answer keys
+### D3. Corpus and answer keys (cdxgen/cdxgen#5164)
 
 The manifest, the build scripts for the keys, and the stored inputs.
 
-### D4. Scorer and baseline
+### D4. Scorer and baseline (cdxgen/cdxgen#5165)
 
 The scorer, plus results for the last 13.x release committed as the baseline. Everything that changes a parser or runtime waits for this.
 
-### D5. One skip list
+### D5. One skip list (cdxgen/cdxgen#5167)
 
 The merged list and the new rule for directories with a manifest. Done when the corpus shows the effect on recall and precision.
 
