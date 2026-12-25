@@ -1,0 +1,25 @@
+plans/cdxgen-14-accuracy.md
+  s_292d24df4505a8::t_5e5faf02f6aba5 5,100,104,108,112,116
+plans/cdxgen-14-binary-identity.md
+  s_292d24df4505a8::t_5eaa7d6f79432d 5,91,95,99,103,107,109,111
+plans/cdxgen-14-engine.md
+  s_292d24df4505a8::t_69e87a702e5d42 5,94,96,98,102,104,106,110,114,116
+plans/cdxgen-14-sandbox.md
+  s_292d24df4505a8::t_1cb7677a8b4569 5,97,101,105,109,113,117,119
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c0fde47c918dc79f1ba988141a043863d57295b1",
+  "prompts": {},
+  "sessions": {
+    "s_292d24df4505a8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c5fe184a-e39c-43bb-8ec5-4c323286afaa",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Team AppThreat <cloud@appthreat.com>"
+    }
+  }
+}
