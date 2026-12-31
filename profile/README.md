@@ -18,6 +18,8 @@ npm install -g @cdxgen/cdxgen
 | [safer-exec](https://github.com/cdxgen/safer-exec)                 | OS-level sandboxing with tracing and auditing for any binary |
 | [caxa](https://github.com/cdxgen/caxa)                             | Packages Node.js applications into single executables        |
 
+The [SBOM index](https://github.com/cdxgen/.github/blob/main/sboms/README.md) links to the SBOMs of the current releases.
+
 ## Getting involved
 
 - Ask questions and share ideas in [Discussions](https://github.com/cdxgen/cdxgen/discussions).

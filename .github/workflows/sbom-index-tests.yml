@@ -1,0 +1,28 @@
+name: SBOM index tests
+
+on:
+  pull_request:
+    paths:
+      - sboms/**
+      - project/lib/github.mjs
+      - .github/workflows/sbom-index*.yml
+  push:
+    branches:
+      - main
+    paths:
+      - sboms/**
+      - project/lib/github.mjs
+
+permissions: {}
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Run the tests
+        run: node --test "sboms/test/*.test.mjs"
