@@ -20,7 +20,7 @@ When an SBOM under an existing tag is replaced, removed or added, the component 
 
 ## The workflows
 
-[sbom-index.yml](../.github/workflows/sbom-index.yml) runs every day and keeps one pull request from the branch `automation/sbom-index`. It replaces that branch on every update, so do not commit to it. GitHub starts no workflows for a pull request opened with the workflow's own token, so the job runs the tests and `--check` before it pushes. Creating the pull request needs the setting "Allow GitHub Actions to create and approve pull requests", in the Actions settings of the organization and of this repository.
+[sbom-index.yml](../.github/workflows/sbom-index.yml) runs every Monday and keeps one pull request from the branch `automation/sbom-index`. It replaces that branch on every update, so do not commit to it. GitHub starts no workflows for a pull request opened with the workflow's own token, so the job runs the tests and `--check` before it pushes. Creating the pull request needs the setting "Allow GitHub Actions to create and approve pull requests", in the Actions settings of the organization and of this repository.
 
 [sbom-index-tests.yml](../.github/workflows/sbom-index-tests.yml) runs the tests, which need no network:
 

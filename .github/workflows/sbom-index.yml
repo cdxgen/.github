@@ -1,12 +1,12 @@
 name: SBOM index
 
-# Looks for new releases once a day and proposes the updated index in one pull
+# Looks for new releases every Monday and proposes the updated index in one pull
 # request. A pull request opened with the workflow's own token starts no other
 # workflow, so the tests run here before anything is pushed. See
 # sboms/MAINTAINING.md.
 on:
   schedule:
-    - cron: '41 4 * * *'
+    - cron: '41 4 * * 1'
   workflow_dispatch:
 
 concurrency:
