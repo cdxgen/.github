@@ -1,0 +1,79 @@
+{
+  "cdxgen/cdxgen": {
+    "description": "The BOM generator: CLI, library, HTTP server and REPL",
+    "lines": [
+      { "major": 13, "npmPackage": "@cdxgen/cdxgen" },
+      { "major": 12, "npmPackage": "@cyclonedx/cdxgen" }
+    ],
+    "packageSboms": {
+      "cdxgen-source.cdx.json": "Source SBOM",
+      "sbom-build.cdx.json": "Build SBOM",
+      "sbom-build.cdx.proto": "Build SBOM"
+    },
+    "imageSboms": {
+      "cdxgen-oci-image.cdx.json": "ghcr.io/cdxgen/cdxgen",
+      "cdxgen-secure-oci-image.cdx.json": "ghcr.io/cdxgen/cdxgen-secure",
+      "cdxgen-deno-oci-image.cdx.json": "ghcr.io/cdxgen/cdxgen-deno",
+      "cdxgen-bun-oci-image.cdx.json": "ghcr.io/cdxgen/cdxgen-bun"
+    },
+    "binaries": [
+      "aibom",
+      "cbom",
+      "cdx-audit",
+      "cdx-convert",
+      "cdx-sign",
+      "cdx-validate",
+      "cdx-verify",
+      "cdxgen",
+      "hbom",
+      "obom",
+      "saasbom",
+      "tracebom"
+    ]
+  },
+  "cdxgen/cdxgen-plugins-bin": {
+    "description": "Native helper binaries that cdxgen uses for deeper analysis",
+    "lines": [{ "npmPackage": "@cdxgen/cdxgen-plugins-bin" }],
+    "platformPackages": [
+      "darwin-amd64",
+      "darwin-arm64",
+      "linux-amd64",
+      "linux-arm",
+      "linux-arm64",
+      "linux-ppc64",
+      "linux-riscv64",
+      "linuxmusl-amd64",
+      "linuxmusl-arm64",
+      "windows-amd64",
+      "windows-arm64"
+    ]
+  },
+  "cdxgen/safer-exec": {
+    "description": "OS-level sandboxing with tracing and auditing for any binary",
+    "lines": [{ "npmPackage": "@cdxgen/safer-exec" }],
+    "platformPackages": [
+      "darwin-amd64",
+      "darwin-arm64",
+      "linux-amd64",
+      "linux-arm64",
+      "windows-amd64",
+      "windows-arm64"
+    ]
+  },
+  "cdxgen/cdx-hbom": {
+    "description": "Hardware Bill of Materials library",
+    "lines": [{ "npmPackage": "@cdxgen/cdx-hbom" }]
+  },
+  "cdxgen/caxa": {
+    "description": "Packages Node.js applications into single executables",
+    "lines": [{ "npmPackage": "@cdxgen/caxa" }]
+  },
+  "cdxgen/cdx-purl": {
+    "description": "Strict package-url parser and builder for Node.js",
+    "lines": [{ "npmPackage": "@cdxgen/cdx-purl" }]
+  },
+  "cdxgen/cdx-proto": {
+    "description": "Read and write CycloneDX BOMs as protocol buffers",
+    "lines": [{ "npmPackage": "@cdxgen/cdx-proto" }]
+  }
+}

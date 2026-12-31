@@ -1,0 +1,76 @@
+name: SBOM index
+
+# Looks for new releases once a day and proposes the updated index in one pull
+# request. A pull request opened with the workflow's own token starts no other
+# workflow, so the tests run here before anything is pushed. See
+# sboms/MAINTAINING.md.
+on:
+  schedule:
+    - cron: '41 4 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: sbom-index
+  cancel-in-progress: false
+
+permissions: {}
+
+jobs:
+  update:
+    if: github.repository == 'cdxgen/.github' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+      pull-requests: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      BRANCH: automation/sbom-index
+      FILES: sboms/index.json sboms/cdxgen-org.cdx.json sboms/README.md
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Continue from the open pull request
+        run: |
+          pr=$(gh pr list --head "$BRANCH" --state open --json number,isCrossRepository \
+            --jq 'map(select(.isCrossRepository | not)) | .[0].number // empty')
+          echo "PR=$pr" >> "$GITHUB_ENV"
+          if [ -n "$pr" ]; then
+            git fetch origin "$BRANCH"
+            # Reuse its UUIDs, unless main has changed the index since.
+            if git diff --quiet "$(git merge-base HEAD FETCH_HEAD)" HEAD -- $FILES; then
+              git checkout FETCH_HEAD -- $FILES
+            fi
+          fi
+
+      - name: Update the index
+        run: node sboms/update.mjs
+
+      - name: Check the result
+        run: |
+          node sboms/update.mjs --check
+          node --test "sboms/test/*.test.mjs"
+
+      - name: Open or update the pull request
+        run: |
+          git add -- $FILES
+          if git diff --cached --quiet; then
+            echo "The index is up to date."
+            exit 0
+          fi
+          if [ -n "$PR" ] && git diff --cached --quiet FETCH_HEAD -- $FILES; then
+            echo "Pull request $PR is up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update the SBOM index"
+          gh auth setup-git
+          git push --force origin "HEAD:refs/heads/$BRANCH"
+          if [ -z "$PR" ]; then
+            gh pr create --base main --head "$BRANCH" --title "Update the SBOM index" \
+              --body "The scheduled SBOM index workflow found new or changed releases. The tests and the check in sboms/MAINTAINING.md passed before this branch was pushed. Warnings about unknown or replaced assets are in the workflow run."
+          fi
