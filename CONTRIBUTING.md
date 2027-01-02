@@ -5,7 +5,7 @@ Thanks for helping out. This guide applies to every repository in the cdxgen org
 ## Before you start
 
 - Open an issue in the relevant repository for bugs and feature requests. For questions and ideas, use [Discussions](https://github.com/cdxgen/cdxgen/discussions) on the main cdxgen repository.
-- Do not report security issues in public. See [SECURITY.md](SECURITY.md).
+- Do not report security issues in public. Wrong or incomplete output, crashes and slow local runs are bugs and belong in a public issue, even when a crafted file causes them. [SECURITY.md](SECURITY.md) says which is which.
 - For larger changes, open an issue or a discussion first so we can agree on the approach before you put in the work.
 
 ## What helps the project most
@@ -14,7 +14,7 @@ The maintainers write most of their code with AI agents, so new code is rarely w
 
 - **Labs.** A reproducible scenario: a script that generates the inputs, the exact command, what the output must and must not contain, and how you know. A lab is strongest when an independent oracle proves the expected answer (another parser, the package manager's own resolved tree, a runtime run of the code) and when it includes controls, such as files that mention an algorithm without using it, or packages that must not appear.
 - **Gap analysis.** A comparison of cdxgen against something outside it: a specification such as CycloneDX, a standard such as a NIST publication, or what an ecosystem's own tools report. The result is a table of what is missing or wrong, with a reproducer for each gap.
-- **Adversarial review.** Take a change that has landed, or a release candidate, and try to break what it claims. Say what you tried even when nothing broke. Reviews of our own tests and fixtures are welcome too.
+- **Adversarial review.** Take a change that has landed, or a release candidate, and try to break what it claims. Say what you tried even when nothing broke. Reviews of our own tests and fixtures are welcome too. The [bug hunt](https://github.com/cdxgen/cdxgen/discussions/4781#discussioncomment-21016388) asks for images that hide a package from cdxgen, and has a prompt and a score.
 - **Synthetic and differential tests.** Generators that write many unusual inputs from a few axes (a grid), and runs that compare cdxgen with another tool and report where they disagree.
 - **Performance profiles.** Wall time, peak memory and output size on a real project, with the versions and the shape of the input, and where the time goes if you can tell. A proposed speed-up should show that the output did not change.
 - **Test data.** Public projects, lockfiles, certificates or binaries that cdxgen handles badly, with their licence, pinned by commit or digest.
