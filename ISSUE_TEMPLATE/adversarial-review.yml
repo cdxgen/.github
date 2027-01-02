@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Pick something that has landed or is about to be released, and try to break what it claims. Reviews that find nothing are useful too, when they say what was tried. See [examples](https://github.com/cdxgen/.github/blob/main/labs/EXAMPLES.md#adversarial-review). 
+        Pick something that has landed or is about to be released, and try to break what it claims. Reviews that find nothing are useful too, when they say what was tried. See [examples](https://github.com/cdxgen/.github/blob/main/labs/EXAMPLES.md#adversarial-review). Packages that are hidden or wrong in the output, crashes and slow local runs belong here. Security vulnerabilities, as the repository's security policy defines them, do not.
   - type: input
     id: target
     attributes:
